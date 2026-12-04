@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-03",
+ "sources": {
+  "amazon": {
+   "status": "ok",
+   "count": 1,
+   "in_stock": 1,
+   "search_pages": 9,
+   "warnings": [
+    "Search page limit reached (3); coverage is partial"
+   ],
+   "search_results": 198,
+   "fetched_at": "2026-12-03T16:47:04.094+02:00",
+   "seconds": 50.6,
+   "last_success_at": "2026-12-03T16:47:04.094+02:00"
+  }
+ },
+ "listings": [
+  {
+   "id": "amazon:B0CWH9WCWT#elkhalafawy",
+   "source": "amazon",
+   "store": "Amazon.eg",
+   "seller": "elkhalafawy",
+   "title": "Sony PlayStation 5 Slim Console Disc, 1 TB Storage Capacity, White | 1 Year Warranty",
+   "url": "https://www.amazon.eg/dp/B0CWH9WCWT",
+   "price": 51000,
+   "old_price": null,
+   "in_stock": true,
+   "model": "disc",
+   "bundle": false,
+   "region": null,
+   "slim_confirmed": true,
+   "seen_at": "2026-12-03T16:47:04.094+02:00"
+  }
+ ],
+ "scans": {
+  "aa76e61fad6c493c8b613763195a61c8": {
+   "amazon": {
+    "at": "2026-12-03T16:47:04.094+02:00",
+    "prices": [
+     [
+      "amazon:B0CWH9WCWT#elkhalafawy",
+      51000,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ "resolved_products": {
+  "gamesspot:https://gamesspoteg.com/en/products/235/": "https://gamesspoteg.com/en/products/235/",
+  "gamesspot:https://gamesspoteg.com/en/products/233/": "https://gamesspoteg.com/en/products/233/",
+  "gamesspot:https://gamesspoteg.com/en/products/692/": "https://gamesspoteg.com/en/products/692/",
+  "gamesspot:https://gamesspoteg.com/en/products/693/": "https://gamesspoteg.com/en/products/693/",
+  "gamesspot:https://gamesspoteg.com/en/products/107/": "https://gamesspoteg.com/en/products/107/",
+  "gamesspot:https://gamesspoteg.com/en/products/106/": "https://gamesspoteg.com/en/products/106/",
+  "gamesspot:https://gamesspoteg.com/en/products/110/": "https://gamesspoteg.com/en/products/110/",
+  "gamesspot:https://gamesspoteg.com/en/products/108/": "https://gamesspoteg.com/en/products/108/",
+  "sigmastore:https://sigmastores.net/en-eg/product-details/ps5-slim-cd-1tb-new-bundle": "https://sigmastores.net/en-eg/product-details/ps5-slim-cd-1tb-new-bundle",
+  "sigmastore:https://sigmastores.net/en-eg/product-details/ps5-slim-digital-825gb-new-bundle": "https://sigmastores.net/en-eg/product-details/ps5-slim-digital-825gb-new-bundle",
+  "sigmastore:https://sigmastores.net/en-eg/product-details/ps5-slim-digital-825gb-new": "https://sigmastores.net/en-eg/product-details/ps5-slim-digital-825gb-new",
+  "sigmastore:https://sigmastores.net/en-eg/product-details/ps5-slim-cd-1tb-used-bundle": "https://sigmastores.net/en-eg/product-details/ps5-slim-cd-1tb-used-bundle",
+  "sigmastore:https://sigmastores.net/en-eg/product-details/ps5-slim-digital-1tb-used-bundle": "https://sigmastores.net/en-eg/product-details/ps5-slim-digital-1tb-used-bundle",
+  "sigmastore:https://sigmastores.net/en-eg/product-details/ps5-slim-digital-825gb-used-bundle": "https://sigmastores.net/en-eg/product-details/ps5-slim-digital-825gb-used-bundle",
+  "sigmastore:https://sigmastores.net/en-eg/product-details/ps5-slim-digital-1tb-used-with-box": "https://sigmastores.net/en-eg/product-details/ps5-slim-digital-1tb-used-with-box",
+  "sigmastore:https://sigmastores.net/en-eg/product-details/ps5-slim-cd-1tb-used": "https://sigmastores.net/en-eg/product-details/ps5-slim-cd-1tb-used",
+  "sigmastore:https://sigmastores.net/en-eg/product-details/ps5-slim-digital-1tb-used": "https://sigmastores.net/en-eg/product-details/ps5-slim-digital-1tb-used",
+  "sigmastore:https://sigmastores.net/en-eg/product-details/ps5-fat-cd-825gb-used-bundle": "https://sigmastores.net/en-eg/product-details/ps5-fat-cd-825gb-used-bundle",
+  "sigmastore:https://sigmastores.net/en-eg/product-details/ps5-slim-digital-825gb-used": "https://sigmastores.net/en-eg/product-details/ps5-slim-digital-825gb-used",
+  "sigmastore:https://sigmastores.net/en-eg/product-details/ps5-fat-cd-825gb-used": "https://sigmastores.net/en-eg/product-details/ps5-fat-cd-825gb-used"
+ },
+ "generated_at": "2026-12-03T16:47:04+02:00"
+}
