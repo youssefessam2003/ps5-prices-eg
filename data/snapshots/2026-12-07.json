@@ -1,0 +1,667 @@
+{
+ "date": "2026-12-07",
+ "sources": {
+  "amazon": {
+   "status": "ok",
+   "count": 1,
+   "in_stock": 1,
+   "search_pages": 7,
+   "warnings": [
+    "Search page limit reached (3); coverage is partial"
+   ],
+   "search_results": 170,
+   "fetched_at": "2026-12-07T16:42:14.323+02:00",
+   "seconds": 62.4,
+   "last_success_at": "2026-12-07T16:42:14.323+02:00"
+  },
+  "noon": {
+   "status": "ok",
+   "count": 25,
+   "in_stock": 25,
+   "search_pages": 4,
+   "search_results": 91,
+   "warnings": [
+    "Additional sellers unavailable for N70023291V: Error",
+    "Additional sellers unavailable for N70022611V: TargetClosedError",
+    "Additional sellers unavailable for N70022610V: TargetClosedError",
+    "Additional sellers unavailable for N70023436V: TargetClosedError",
+    "Additional sellers unavailable for N70116654V: TargetClosedError",
+    "Additional sellers unavailable for N70038189V: TargetClosedError",
+    "Additional sellers unavailable for N70027875V: TargetClosedError",
+    "Additional sellers unavailable for N70051818V: TargetClosedError",
+    "Additional sellers unavailable for N70093141V: TargetClosedError",
+    "Additional sellers unavailable for N70027878V: TargetClosedError",
+    "Additional sellers unavailable for N70025575V: TargetClosedError",
+    "Additional sellers unavailable for N70027877V: TargetClosedError",
+    "Additional sellers unavailable for N70684117V: TargetClosedError",
+    "Additional sellers unavailable for N70221417V: TargetClosedError",
+    "Additional sellers unavailable for N70023443V: TargetClosedError",
+    "Additional sellers unavailable for N71638633V: TargetClosedError",
+    "Additional sellers unavailable for N70249200V: TargetClosedError",
+    "Additional sellers unavailable for https://www.noon.com/egypt-en/playstation-5-digital-edition-console-with-extra-blue-controller/N53314496A/p/?o=c9c7bba09c4f96ec: TargetClosedError",
+    "Additional sellers unavailable for N70023437V: TargetClosedError",
+    "Additional sellers unavailable for N70214356V: TargetClosedError",
+    "Additional sellers unavailable for https://www.noon.com/egypt-en/playstation-5-console-disc-version-with-controller/N40633047A/p/?o=f931ec7aa2a1c6ea: TargetClosedError",
+    "Additional sellers unavailable for N70211795V: TargetClosedError"
+   ],
+   "fetched_at": "2026-12-07T16:43:52.949+02:00",
+   "seconds": 98.6,
+   "last_success_at": "2026-12-07T16:43:52.949+02:00"
+  },
+  "jumia": {
+   "status": "error",
+   "error": "RuntimeError: https://www.jumia.com.eg/catalog/?q=playstation+5+slim: Page.goto: Target page, context or browser has been closed; https://www.jumia.com.eg/catalog/?q=ps5+slim+digital: Page.goto: Target page, context or browser has been closed",
+   "search_results": 0,
+   "warnings": [
+    "https://www.jumia.com.eg/catalog/?q=playstation+5+slim: Page.goto: Target page, context or browser has been closed",
+    "https://www.jumia.com.eg/catalog/?q=ps5+slim+digital: Page.goto: Target page, context or browser has been closed"
+   ],
+   "fetched_at": "2026-12-07T16:43:52.964+02:00",
+   "seconds": 0.0
+  },
+  "carrefour": {
+   "status": "error",
+   "error": "RuntimeError: https://www.carrefouregypt.com/mafegy/en/c/NFEGY4090101: Page.goto: Target page, context or browser has been closed; https://www.carrefouregypt.com/mafegy/en/search?keyword=playstation%205%20slim: Page.goto: Target page, context or browser has been closed",
+   "search_results": 0,
+   "warnings": [
+    "https://www.carrefouregypt.com/mafegy/en/c/NFEGY4090101: Page.goto: Target page, context or browser has been closed",
+    "https://www.carrefouregypt.com/mafegy/en/search?keyword=playstation%205%20slim: Page.goto: Target page, context or browser has been closed"
+   ],
+   "fetched_at": "2026-12-07T16:43:52.981+02:00",
+   "seconds": 0.0
+  }
+ },
+ "listings": [
+  {
+   "id": "amazon:B0CKYM15RJ#elkhalafawy",
+   "source": "amazon",
+   "store": "Amazon.eg",
+   "seller": "elkhalafawy",
+   "title": "Sony PlayStation 5 SLIM Disc [ NEW 2023 Model ]",
+   "url": "https://www.amazon.eg/dp/B0CKYM15RJ",
+   "price": 54000,
+   "old_price": null,
+   "in_stock": true,
+   "model": "disc",
+   "bundle": false,
+   "region": null,
+   "slim_confirmed": true,
+   "seen_at": "2026-12-07T16:42:14.323+02:00"
+  },
+  {
+   "id": "noon:N70022609V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Slim Console (International Version) Disc Version With Controller - New Model 2023",
+   "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-disc-version-with-controller-new-model-2023/N70022609V/p/",
+   "price": 53000,
+   "old_price": null,
+   "in_stock": true,
+   "model": "disc",
+   "bundle": false,
+   "region": "International",
+   "slim_confirmed": true,
+   "seen_at": "2026-12-07T16:43:52.949+02:00"
+  },
+  {
+   "id": "noon:N70022612V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Slim Console (International Version) Digital Edition With Controller",
+   "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-digital-edition-with-controller/N70022612V/p/",
+   "price": 50000,
+   "old_price": null,
+   "in_stock": true,
+   "model": "digital",
+   "bundle": false,
+   "region": "International",
+   "slim_confirmed": true,
+   "seen_at": "2026-12-07T16:43:52.949+02:00"
+  },
+  {
+   "id": "noon:N72965255V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Slim Console (Disc Edition) - 1TB - 1Y Warranty",
+   "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-disc-edition-1tb-1y-warranty/N72965255V/p/",
+   "price": 55009,
+   "old_price": null,
+   "in_stock": true,
+   "model": "disc",
+   "bundle": false,
+   "region": null,
+   "slim_confirmed": true,
+   "seen_at": "2026-12-07T16:43:52.949+02:00"
+  },
+  {
+   "id": "noon:N70023291V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Slim (International Version) Disc DualSense Wireless Controller Double Pack",
+   "url": "https://www.noon.com/egypt-en/playstation-5-slim-international-version-disc-dualsense-wireless-controller-double-pack/N70023291V/p/",
+   "price": 63999,
+   "old_price": null,
+   "in_stock": true,
+   "model": "disc",
+   "bundle": false,
+   "region": "International",
+   "slim_confirmed": true,
+   "seen_at": "2026-12-07T16:43:52.949+02:00"
+  },
+  {
+   "id": "noon:N70022611V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Disc Version Slim Console With Controller (UAE Version)",
+   "url": "https://www.noon.com/egypt-en/playstation-5-disc-version-slim-console-with-controller-uae-version/N70022611V/p/",
+   "price": 53906,
+   "old_price": null,
+   "in_stock": true,
+   "model": "disc",
+   "bundle": false,
+   "region": "UAE",
+   "slim_confirmed": true,
+   "seen_at": "2026-12-07T16:43:52.949+02:00"
+  },
+  {
+   "id": "noon:N70022610V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Digital Edition Slim Console With Controller (UAE Version)",
+   "url": "https://www.noon.com/egypt-en/playstation-5-digital-edition-slim-console-with-controller-uae-version/N70022610V/p/",
+   "price": 54999,
+   "old_price": null,
+   "in_stock": true,
+   "model": "digital",
+   "bundle": false,
+   "region": "UAE",
+   "slim_confirmed": true,
+   "seen_at": "2026-12-07T16:43:52.949+02:00"
+  },
+  {
+   "id": "noon:N70023436V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Slim Digital DualSense Wireless Controller Double Pack",
+   "url": "https://www.noon.com/egypt-en/playstation-5-slim-digital-dualsense-wireless-controller-double-pack/N70023436V/p/",
+   "price": 66999,
+   "old_price": null,
+   "in_stock": true,
+   "model": "digital",
+   "bundle": false,
+   "region": null,
+   "slim_confirmed": true,
+   "seen_at": "2026-12-07T16:43:52.949+02:00"
+  },
+  {
+   "id": "noon:N70116654V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Slim Digital Console (KSA Version) With Extra Dualsense Wireless Controller - White",
+   "url": "https://www.noon.com/egypt-en/playstation-5-slim-digital-console-ksa-version-with-extra-dualsense-wireless-controller-white/N70116654V/p/",
+   "price": 63999,
+   "old_price": null,
+   "in_stock": true,
+   "model": "digital",
+   "bundle": true,
+   "region": "KSA",
+   "slim_confirmed": true,
+   "seen_at": "2026-12-07T16:43:52.949+02:00"
+  },
+  {
+   "id": "noon:N70038189V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Slim Console Disc Version With Controller - New Model 2023 (International Version)",
+   "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-disc-version-with-controller-new-model-2023-international-version/N70038189V/p/",
+   "price": 59999,
+   "old_price": null,
+   "in_stock": true,
+   "model": "disc",
+   "bundle": false,
+   "region": "International",
+   "slim_confirmed": true,
+   "seen_at": "2026-12-07T16:43:52.949+02:00"
+  },
+  {
+   "id": "noon:N70027875V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Slim Console Disc Version With Extra Black Controller",
+   "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-disc-version-with-extra-black-controller/N70027875V/p/",
+   "price": 64999,
+   "old_price": null,
+   "in_stock": true,
+   "model": "disc",
+   "bundle": true,
+   "region": null,
+   "slim_confirmed": true,
+   "seen_at": "2026-12-07T16:43:52.949+02:00"
+  },
+  {
+   "id": "noon:N70051818V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Slim Disc Console With Extra Wireless Controller - Grey Camouflage",
+   "url": "https://www.noon.com/egypt-en/playstation-5-slim-disc-console-with-extra-wireless-controller-grey-camouflage/N70051818V/p/",
+   "price": 65999,
+   "old_price": null,
+   "in_stock": true,
+   "model": "disc",
+   "bundle": true,
+   "region": null,
+   "slim_confirmed": true,
+   "seen_at": "2026-12-07T16:43:52.949+02:00"
+  },
+  {
+   "id": "noon:N70093141V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Slim Console Digital Edition With Extra Purple Controller",
+   "url": "https://www.noon.com/egypt-en/sony-playstation-5-slim-console-digital-edition-with-extra-purple-controller/N70093141V/p/",
+   "price": 65999,
+   "old_price": null,
+   "in_stock": true,
+   "model": "digital",
+   "bundle": true,
+   "region": null,
+   "slim_confirmed": true,
+   "seen_at": "2026-12-07T16:43:52.949+02:00"
+  },
+  {
+   "id": "noon:N70027878V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Slim Console Disc Version With Additional Red Controller",
+   "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-disc-version-with-additional-red-controller/N70027878V/p/",
+   "price": 67999,
+   "old_price": null,
+   "in_stock": true,
+   "model": "disc",
+   "bundle": true,
+   "region": null,
+   "slim_confirmed": true,
+   "seen_at": "2026-12-07T16:43:52.949+02:00"
+  },
+  {
+   "id": "noon:N70025575V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Digital Edition Slim Console With Controller (International Version)",
+   "url": "https://www.noon.com/egypt-en/playstation-5-digital-edition-slim-console-with-controller-international-version/N70025575V/p/",
+   "price": 55999,
+   "old_price": null,
+   "in_stock": true,
+   "model": "digital",
+   "bundle": false,
+   "region": "International",
+   "slim_confirmed": true,
+   "seen_at": "2026-12-07T16:43:52.949+02:00"
+  },
+  {
+   "id": "noon:N70027877V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Slim Console Disc Version With Extra Grey Camouflage Controller",
+   "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-disc-version-with-extra-grey-camouflage-controller/N70027877V/p/",
+   "price": 67000,
+   "old_price": null,
+   "in_stock": true,
+   "model": "disc",
+   "bundle": true,
+   "region": null,
+   "slim_confirmed": true,
+   "seen_at": "2026-12-07T16:43:52.949+02:00"
+  },
+  {
+   "id": "noon:N70684117V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Disc Slim Console With Extra White Controller And FC 27 - (International Version)",
+   "url": "https://www.noon.com/egypt-en/playstation-5-disc-slim-console-with-extra-white-controller-and-fc-27-international-version/N70684117V/p/",
+   "price": 77999,
+   "old_price": null,
+   "in_stock": true,
+   "model": "disc",
+   "bundle": true,
+   "region": "International",
+   "slim_confirmed": true,
+   "seen_at": "2026-12-07T16:43:52.949+02:00"
+  },
+  {
+   "id": "noon:N70221417V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Disc Slim Console With Extra White Controller And FC 26 - (International Version)",
+   "url": "https://www.noon.com/egypt-en/playstation-5-disc-slim-console-with-extra-white-controller-and-fc-26-international-version/N70221417V/p/",
+   "price": 76999,
+   "old_price": null,
+   "in_stock": true,
+   "model": "disc",
+   "bundle": true,
+   "region": "International",
+   "slim_confirmed": true,
+   "seen_at": "2026-12-07T16:43:52.949+02:00"
+  },
+  {
+   "id": "noon:N70023443V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 (UAE Version) Console Digital Version With Controller - New Model 2023",
+   "url": "https://www.noon.com/egypt-en/playstation-5-uae-version-console-digital-version-with-controller-new-model-2023/N70023443V/p/",
+   "price": 50933,
+   "old_price": null,
+   "in_stock": true,
+   "model": "digital",
+   "bundle": false,
+   "region": "UAE",
+   "slim_confirmed": false,
+   "seen_at": "2026-12-07T16:43:52.949+02:00"
+  },
+  {
+   "id": "noon:N71638633V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Slim Console (Digital Edition) - 825 GB - 1Y Warranty",
+   "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-digital-edition-825-gb-1y-warranty/N71638633V/p/",
+   "price": 49839,
+   "old_price": null,
+   "in_stock": true,
+   "model": "digital",
+   "bundle": false,
+   "region": null,
+   "slim_confirmed": true,
+   "seen_at": "2026-12-07T16:43:52.949+02:00"
+  },
+  {
+   "id": "noon:N70249200V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Digital Edition with EA SPORTS FC 26 Bundle",
+   "url": "https://www.noon.com/egypt-en/playstation-5-digital-edition-with-ea-sports-fc-26-bundle/N70249200V/p/",
+   "price": 56999,
+   "old_price": null,
+   "in_stock": true,
+   "model": "digital",
+   "bundle": true,
+   "region": null,
+   "slim_confirmed": false,
+   "seen_at": "2026-12-07T16:43:52.949+02:00"
+  },
+  {
+   "id": "noon:https://www.noon.com/egypt-en/playstation-5-digital-edition-console-with-extra-blue-controller/N53314496A/p/?o=c9c7bba09c4f96ec",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Digital Edition Console With Extra Blue Controller",
+   "url": "https://www.noon.com/egypt-en/playstation-5-digital-edition-console-with-extra-blue-controller/N53314496A/p/",
+   "price": 53650,
+   "old_price": null,
+   "in_stock": true,
+   "model": "digital",
+   "bundle": true,
+   "region": null,
+   "slim_confirmed": false,
+   "seen_at": "2026-12-07T16:43:52.949+02:00"
+  },
+  {
+   "id": "noon:N70023437V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 (UAE Version) Console Disc Version With Controller - New Model 2023",
+   "url": "https://www.noon.com/egypt-en/playstation-5-uae-version-console-disc-version-with-controller-new-model-2023/N70023437V/p/",
+   "price": 53777,
+   "old_price": null,
+   "in_stock": true,
+   "model": "disc",
+   "bundle": false,
+   "region": "UAE",
+   "slim_confirmed": false,
+   "seen_at": "2026-12-07T16:43:52.949+02:00"
+  },
+  {
+   "id": "noon:N70214356V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 + Ghost of Yotei Limited Edition Disc Console- UAE Version",
+   "url": "https://www.noon.com/egypt-en/playstation-5-ghost-of-yotei-limited-edition-disc-console-uae-version/N70214356V/p/",
+   "price": 84999,
+   "old_price": null,
+   "in_stock": true,
+   "model": "disc",
+   "bundle": true,
+   "region": "UAE",
+   "slim_confirmed": false,
+   "seen_at": "2026-12-07T16:43:52.949+02:00"
+  },
+  {
+   "id": "noon:https://www.noon.com/egypt-en/playstation-5-console-disc-version-with-controller/N40633047A/p/?o=f931ec7aa2a1c6ea",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Console (Disc Version) With Controller",
+   "url": "https://www.noon.com/egypt-en/playstation-5-console-disc-version-with-controller/N40633047A/p/",
+   "price": 59999,
+   "old_price": null,
+   "in_stock": true,
+   "model": "disc",
+   "bundle": false,
+   "region": null,
+   "slim_confirmed": false,
+   "seen_at": "2026-12-07T16:43:52.949+02:00"
+  },
+  {
+   "id": "noon:N70211795V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PS5 Console – Ghost of Yōtei™ Gold Limited Edition Bundle",
+   "url": "https://www.noon.com/egypt-en/ps5-console-ghost-of-y-tei-gold-limited-edition-bundle/N70211795V/p/",
+   "price": 84999,
+   "old_price": null,
+   "in_stock": true,
+   "model": "disc",
+   "bundle": true,
+   "region": null,
+   "slim_confirmed": false,
+   "seen_at": "2026-12-07T16:43:52.949+02:00"
+  }
+ ],
+ "scans": {
+  "f277a6cb6ec94718a0f844d366cb1bf0": {
+   "amazon": {
+    "at": "2026-12-07T16:42:14.323+02:00",
+    "prices": [
+     [
+      "amazon:B0CKYM15RJ#elkhalafawy",
+      54000,
+      1
+     ]
+    ]
+   },
+   "noon": {
+    "at": "2026-12-07T16:43:52.949+02:00",
+    "prices": [
+     [
+      "noon:N70022609V",
+      53000,
+      1
+     ],
+     [
+      "noon:N70022612V",
+      50000,
+      1
+     ],
+     [
+      "noon:N72965255V",
+      55009,
+      1
+     ],
+     [
+      "noon:N70023291V",
+      63999,
+      1
+     ],
+     [
+      "noon:N70022611V",
+      53906,
+      1
+     ],
+     [
+      "noon:N70022610V",
+      54999,
+      1
+     ],
+     [
+      "noon:N70023436V",
+      66999,
+      1
+     ],
+     [
+      "noon:N70116654V",
+      63999,
+      1
+     ],
+     [
+      "noon:N70038189V",
+      59999,
+      1
+     ],
+     [
+      "noon:N70027875V",
+      64999,
+      1
+     ],
+     [
+      "noon:N70051818V",
+      65999,
+      1
+     ],
+     [
+      "noon:N70093141V",
+      65999,
+      1
+     ],
+     [
+      "noon:N70027878V",
+      67999,
+      1
+     ],
+     [
+      "noon:N70025575V",
+      55999,
+      1
+     ],
+     [
+      "noon:N70027877V",
+      67000,
+      1
+     ],
+     [
+      "noon:N70684117V",
+      77999,
+      1
+     ],
+     [
+      "noon:N70221417V",
+      76999,
+      1
+     ],
+     [
+      "noon:N70023443V",
+      50933,
+      1
+     ],
+     [
+      "noon:N71638633V",
+      49839,
+      1
+     ],
+     [
+      "noon:N70249200V",
+      56999,
+      1
+     ],
+     [
+      "noon:https://www.noon.com/egypt-en/playstation-5-digital-edition-console-with-extra-blue-controller/N53314496A/p/?o=c9c7bba09c4f96ec",
+      53650,
+      1
+     ],
+     [
+      "noon:N70023437V",
+      53777,
+      1
+     ],
+     [
+      "noon:N70214356V",
+      84999,
+      1
+     ],
+     [
+      "noon:https://www.noon.com/egypt-en/playstation-5-console-disc-version-with-controller/N40633047A/p/?o=f931ec7aa2a1c6ea",
+      59999,
+      1
+     ],
+     [
+      "noon:N70211795V",
+      84999,
+      1
+     ]
+    ]
+   },
+   "jumia": {
+    "at": "2026-12-07T16:43:52.964+02:00",
+    "prices": []
+   },
+   "carrefour": {
+    "at": "2026-12-07T16:43:52.981+02:00",
+    "prices": []
+   }
+  }
+ },
+ "resolved_products": {
+  "gamesspot:https://gamesspoteg.com/en/products/235/": "https://gamesspoteg.com/en/products/235/",
+  "gamesspot:https://gamesspoteg.com/en/products/233/": "https://gamesspoteg.com/en/products/233/",
+  "gamesspot:https://gamesspoteg.com/en/products/692/": "https://gamesspoteg.com/en/products/692/",
+  "gamesspot:https://gamesspoteg.com/en/products/693/": "https://gamesspoteg.com/en/products/693/",
+  "gamesspot:https://gamesspoteg.com/en/products/107/": "https://gamesspoteg.com/en/products/107/",
+  "gamesspot:https://gamesspoteg.com/en/products/106/": "https://gamesspoteg.com/en/products/106/",
+  "gamesspot:https://gamesspoteg.com/en/products/110/": "https://gamesspoteg.com/en/products/110/",
+  "gamesspot:https://gamesspoteg.com/en/products/108/": "https://gamesspoteg.com/en/products/108/",
+  "sigmastore:https://sigmastores.net/en-eg/product-details/ps5-slim-cd-1tb-new-bundle": "https://sigmastores.net/en-eg/product-details/ps5-slim-cd-1tb-new-bundle",
+  "sigmastore:https://sigmastores.net/en-eg/product-details/ps5-slim-digital-825gb-new-bundle": "https://sigmastores.net/en-eg/product-details/ps5-slim-digital-825gb-new-bundle",
+  "sigmastore:https://sigmastores.net/en-eg/product-details/ps5-slim-digital-825gb-new": "https://sigmastores.net/en-eg/product-details/ps5-slim-digital-825gb-new",
+  "sigmastore:https://sigmastores.net/en-eg/product-details/ps5-slim-cd-1tb-used-bundle": "https://sigmastores.net/en-eg/product-details/ps5-slim-cd-1tb-used-bundle",
+  "sigmastore:https://sigmastores.net/en-eg/product-details/ps5-slim-digital-1tb-used-bundle": "https://sigmastores.net/en-eg/product-details/ps5-slim-digital-1tb-used-bundle",
+  "sigmastore:https://sigmastores.net/en-eg/product-details/ps5-slim-digital-825gb-used-bundle": "https://sigmastores.net/en-eg/product-details/ps5-slim-digital-825gb-used-bundle",
+  "sigmastore:https://sigmastores.net/en-eg/product-details/ps5-slim-digital-1tb-used-with-box": "https://sigmastores.net/en-eg/product-details/ps5-slim-digital-1tb-used-with-box",
+  "sigmastore:https://sigmastores.net/en-eg/product-details/ps5-slim-cd-1tb-used": "https://sigmastores.net/en-eg/product-details/ps5-slim-cd-1tb-used",
+  "sigmastore:https://sigmastores.net/en-eg/product-details/ps5-slim-digital-1tb-used": "https://sigmastores.net/en-eg/product-details/ps5-slim-digital-1tb-used",
+  "sigmastore:https://sigmastores.net/en-eg/product-details/ps5-fat-cd-825gb-used-bundle": "https://sigmastores.net/en-eg/product-details/ps5-fat-cd-825gb-used-bundle",
+  "sigmastore:https://sigmastores.net/en-eg/product-details/ps5-slim-digital-825gb-used": "https://sigmastores.net/en-eg/product-details/ps5-slim-digital-825gb-used",
+  "sigmastore:https://sigmastores.net/en-eg/product-details/ps5-fat-cd-825gb-used": "https://sigmastores.net/en-eg/product-details/ps5-fat-cd-825gb-used"
+ },
+ "generated_at": "2026-12-07T16:43:52+02:00"
+}
