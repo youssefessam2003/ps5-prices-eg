@@ -1,81 +1,81 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-10",
  "sources": {
   "amazon": {
    "status": "ok",
-   "count": 1,
-   "in_stock": 1,
-   "search_pages": 7,
+   "count": 2,
+   "in_stock": 2,
+   "search_pages": 9,
    "warnings": [
     "Search page limit reached (3); coverage is partial"
    ],
-   "search_results": 172,
-   "fetched_at": "2026-12-08T16:32:44.799+02:00",
-   "seconds": 60.7,
-   "last_success_at": "2026-12-08T16:32:44.799+02:00"
+   "search_results": 207,
+   "fetched_at": "2026-12-10T12:18:51.038+02:00",
+   "seconds": 60.2,
+   "last_success_at": "2026-12-10T12:18:51.038+02:00"
   },
   "noon": {
    "status": "ok",
-   "count": 24,
-   "in_stock": 24,
+   "count": 28,
+   "in_stock": 28,
    "search_pages": 4,
-   "search_results": 94,
-   "fetched_at": "2026-12-08T16:39:23.459+02:00",
-   "seconds": 398.7,
-   "last_success_at": "2026-12-08T16:39:23.459+02:00"
+   "search_results": 92,
+   "fetched_at": "2026-12-10T12:26:48.534+02:00",
+   "seconds": 477.5,
+   "last_success_at": "2026-12-10T12:26:48.534+02:00"
   },
   "jumia": {
    "status": "ok",
    "count": 0,
    "in_stock": 0,
    "search_pages": 2,
-   "search_results": 24,
+   "search_results": 27,
    "warnings": [
     "No matching console offers returned; inspect source coverage"
    ],
-   "fetched_at": "2026-12-08T16:39:33.853+02:00",
+   "fetched_at": "2026-12-10T12:26:59.063+02:00",
    "seconds": 10.4,
-   "last_success_at": "2026-12-08T16:39:33.853+02:00"
+   "last_success_at": "2026-12-10T12:26:59.063+02:00"
   },
   "carrefour": {
    "status": "ok",
    "count": 1,
    "in_stock": 1,
    "search_pages": 2,
-   "search_results": 21,
-   "fetched_at": "2026-12-08T16:39:45.720+02:00",
+   "search_results": 18,
+   "fetched_at": "2026-12-10T12:27:10.955+02:00",
    "seconds": 11.9,
-   "last_success_at": "2026-12-08T16:39:45.720+02:00"
+   "last_success_at": "2026-12-10T12:27:10.955+02:00"
   },
   "btech": {
    "status": "ok",
    "count": 18,
    "in_stock": 18,
    "search_pages": 1,
-   "product_links": 20,
-   "products_examined": 20,
-   "fetched_at": "2026-12-08T16:40:01.050+02:00",
-   "seconds": 15.3,
-   "last_success_at": "2026-12-08T16:40:01.050+02:00"
+   "product_links": 18,
+   "products_examined": 18,
+   "fetched_at": "2026-12-10T12:27:23.587+02:00",
+   "seconds": 12.6,
+   "last_success_at": "2026-12-10T12:27:23.587+02:00"
   },
   "2b": {
    "status": "error",
    "error": "RuntimeError: No console product links discovered; check search route, rendering or source configuration",
    "search_pages": 1,
    "product_links": 0,
-   "fetched_at": "2026-12-08T16:40:06.818+02:00",
-   "seconds": 5.8
+   "fetched_at": "2026-12-10T12:27:29.145+02:00",
+   "seconds": 5.6
   },
   "raneen": {
    "status": "ok",
    "count": 1,
-   "in_stock": 1,
+   "in_stock": 0,
    "search_pages": 1,
    "product_links": 1,
    "products_examined": 1,
-   "fetched_at": "2026-12-08T16:40:14.496+02:00",
-   "seconds": 7.7,
-   "last_success_at": "2026-12-08T16:40:14.496+02:00"
+   "fetched_at": "2026-12-10T12:27:36.635+02:00",
+   "seconds": 7.5,
+   "last_success_at": "2026-12-10T12:27:36.635+02:00"
   },
   "raya": {
    "status": "ok",
@@ -84,9 +84,9 @@
    "search_pages": 1,
    "product_links": 1,
    "products_examined": 1,
-   "fetched_at": "2026-12-08T16:40:27.093+02:00",
-   "seconds": 12.6,
-   "last_success_at": "2026-12-08T16:40:27.093+02:00"
+   "fetched_at": "2026-12-10T12:27:46.200+02:00",
+   "seconds": 9.6,
+   "last_success_at": "2026-12-10T12:27:46.200+02:00"
   },
   "elaraby": {
    "status": "error",
@@ -94,7 +94,7 @@
    "search_pages": 1,
    "product_links": 1,
    "products_examined": 1,
-   "fetched_at": "2026-12-08T16:40:37.888+02:00",
+   "fetched_at": "2026-12-10T12:27:56.961+02:00",
    "seconds": 10.8
   },
   "dubaiphone": {
@@ -102,27 +102,27 @@
    "error": "RuntimeError: No console product links discovered; check search route, rendering or source configuration",
    "search_pages": 1,
    "product_links": 0,
-   "fetched_at": "2026-12-08T16:40:43.557+02:00",
-   "seconds": 5.7
+   "fetched_at": "2026-12-10T12:28:03.629+02:00",
+   "seconds": 6.7
   },
   "elnekhely": {
    "status": "error",
    "error": "RuntimeError: No console product links discovered; check search route, rendering or source configuration",
    "search_pages": 2,
    "product_links": 0,
-   "fetched_at": "2026-12-08T16:40:54.665+02:00",
-   "seconds": 11.1
+   "fetched_at": "2026-12-10T12:28:14.579+02:00",
+   "seconds": 10.9
   },
   "games2egypt": {
    "status": "ok",
    "count": 21,
    "in_stock": 2,
    "search_pages": 2,
-   "product_links": 24,
-   "products_examined": 24,
-   "fetched_at": "2026-12-08T16:41:16.029+02:00",
-   "seconds": 21.4,
-   "last_success_at": "2026-12-08T16:41:16.029+02:00"
+   "product_links": 23,
+   "products_examined": 23,
+   "fetched_at": "2026-12-10T12:28:33.164+02:00",
+   "seconds": 18.6,
+   "last_success_at": "2026-12-10T12:28:33.164+02:00"
   },
   "gamesworld": {
    "status": "error",
@@ -130,8 +130,8 @@
    "search_pages": 1,
    "product_links": 18,
    "products_examined": 18,
-   "fetched_at": "2026-12-08T16:41:45.795+02:00",
-   "seconds": 29.8
+   "fetched_at": "2026-12-10T12:28:57.409+02:00",
+   "seconds": 24.2
   },
   "gamerzlounge": {
    "status": "ok",
@@ -140,9 +140,9 @@
    "search_pages": 1,
    "product_links": 4,
    "products_examined": 4,
-   "fetched_at": "2026-12-08T16:41:55.139+02:00",
-   "seconds": 9.3,
-   "last_success_at": "2026-12-08T16:41:55.139+02:00"
+   "fetched_at": "2026-12-10T12:29:27.589+02:00",
+   "seconds": 30.2,
+   "last_success_at": "2026-12-10T12:29:27.589+02:00"
   },
   "kaafo": {
    "status": "error",
@@ -152,94 +152,94 @@
     "Listing page limit reached (4); coverage is partial"
    ],
    "product_links": 0,
-   "fetched_at": "2026-12-08T16:42:21.776+02:00",
-   "seconds": 26.6
+   "fetched_at": "2026-12-10T12:29:52.851+02:00",
+   "seconds": 25.3
   },
   "shamy": {
-   "status": "ok",
-   "count": 12,
-   "in_stock": 6,
-   "catalog_pages": 1,
-   "products_examined": 13,
-   "fetched_at": "2026-12-08T16:42:22.279+02:00",
-   "seconds": 0.5,
-   "last_success_at": "2026-12-08T16:42:22.279+02:00"
+   "status": "error",
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://shamystores.com/collections/ps5-consoles/products.json?limit=250&page=1",
+   "fetched_at": "2026-12-10T12:29:53.304+02:00",
+   "seconds": 0.5
   },
   "xprs": {
    "status": "ok",
    "count": 5,
    "in_stock": 1,
-   "search_pages": 5,
+   "search_pages": 9,
    "product_links": 16,
    "products_examined": 16,
    "warnings": [
-    "429 Client Error: Too Many Requests for url: https://myxprs.com/search?q=ps5&type=product&page=1"
+    "429 Client Error: Too Many Requests for url: https://myxprs.com/search?q=%D8%A8%D9%84%D8%A7%D9%8A%D8%B3%D8%AA%D9%8A%D8%B4%D9%86+5&type=product&page=1"
    ],
-   "fetched_at": "2026-12-08T16:42:33.757+02:00",
-   "seconds": 11.5,
-   "last_success_at": "2026-12-08T16:42:33.757+02:00"
+   "fetched_at": "2026-12-10T12:30:09.136+02:00",
+   "seconds": 15.8,
+   "last_success_at": "2026-12-10T12:30:09.136+02:00"
   },
   "tharaa": {
    "status": "ok",
    "count": 2,
    "in_stock": 2,
-   "search_pages": 5,
+   "search_pages": 9,
    "warnings": [
     "Search page limit reached for playstation 5; coverage is partial",
-    "429 Client Error: Too Many Requests for url: https://tharaastore.com/search?q=ps5&type=product&page=1"
+    "Search page limit reached for ps5; coverage is partial",
+    "429 Client Error: Too Many Requests for url: https://tharaastore.com/search?q=%D8%A8%D9%84%D8%A7%D9%8A%D8%B3%D8%AA%D9%8A%D8%B4%D9%86+5&type=product&page=1"
    ],
    "product_links": 18,
    "products_examined": 18,
-   "fetched_at": "2026-12-08T16:42:45.096+02:00",
-   "seconds": 11.3,
-   "last_success_at": "2026-12-08T16:42:45.096+02:00"
+   "fetched_at": "2026-12-10T12:30:22.996+02:00",
+   "seconds": 13.9,
+   "last_success_at": "2026-12-10T12:30:22.996+02:00"
   },
   "dream2000": {
    "status": "error",
-   "error": "RuntimeError: 429 Client Error: Too Many Requests for url: https://dream2000.com/en/search?q=ps5&type=product&page=1",
-   "search_pages": 5,
+   "error": "RuntimeError: 429 Client Error: Too Many Requests for url: https://dream2000.com/en/search?q=ps5&type=product&page=2",
+   "search_pages": 6,
    "warnings": [
     "Search page limit reached for playstation 5; coverage is partial",
-    "429 Client Error: Too Many Requests for url: https://dream2000.com/en/search?q=ps5&type=product&page=1"
+    "429 Client Error: Too Many Requests for url: https://dream2000.com/en/search?q=ps5&type=product&page=2"
    ],
    "product_links": 1,
    "products_examined": 1,
-   "fetched_at": "2026-12-08T16:42:51.256+02:00",
-   "seconds": 6.1
+   "fetched_at": "2026-12-10T12:30:31.203+02:00",
+   "seconds": 8.2
   },
   "ahw": {
    "status": "ok",
    "count": 1,
    "in_stock": 1,
-   "search_pages": 7,
+   "search_pages": 9,
    "product_links": 1,
    "products_examined": 1,
    "warnings": [
-    "429 Client Error: Too Many Requests for url: https://ahw.store/search?q=%D8%A8%D9%84%D8%A7%D9%8A+%D8%B3%D8%AA%D9%8A%D8%B4%D9%86+5&type=product&page=1"
+    "429 Client Error: Too Many Requests for url: https://ahw.store/search?q=ps5+slim&type=product&page=1"
    ],
-   "fetched_at": "2026-12-08T16:42:56.853+02:00",
-   "seconds": 5.6,
-   "last_success_at": "2026-12-08T16:42:56.853+02:00"
+   "fetched_at": "2026-12-10T12:30:37.980+02:00",
+   "seconds": 6.8,
+   "last_success_at": "2026-12-10T12:30:37.980+02:00"
   },
   "miami": {
    "status": "ok",
-   "count": 1,
+   "count": 0,
    "in_stock": 0,
    "search_pages": 4,
-   "products_examined": 4,
-   "fetched_at": "2026-12-08T16:43:04.692+02:00",
-   "seconds": 7.8,
-   "last_success_at": "2026-12-08T16:43:04.692+02:00"
+   "products_examined": 3,
+   "warnings": [
+    "No matching console offers returned; inspect source coverage"
+   ],
+   "fetched_at": "2026-12-10T12:30:45.716+02:00",
+   "seconds": 7.7,
+   "last_success_at": "2026-12-10T12:30:45.716+02:00"
   },
   "ts3era": {
    "status": "ok",
    "count": 6,
-   "in_stock": 1,
+   "in_stock": 3,
    "search_pages": 4,
    "products_examined": 97,
-   "fetched_at": "2026-12-08T16:43:13.224+02:00",
-   "seconds": 8.5,
-   "last_success_at": "2026-12-08T16:43:13.224+02:00"
+   "fetched_at": "2026-12-10T12:30:56.617+02:00",
+   "seconds": 10.9,
+   "last_success_at": "2026-12-10T12:30:56.617+02:00"
   },
   "shiko": {
    "status": "ok",
@@ -247,9 +247,9 @@
    "in_stock": 1,
    "search_pages": 4,
    "products_examined": 15,
-   "fetched_at": "2026-12-08T16:43:15.765+02:00",
-   "seconds": 2.5,
-   "last_success_at": "2026-12-08T16:43:15.765+02:00"
+   "fetched_at": "2026-12-10T12:30:59.367+02:00",
+   "seconds": 2.7,
+   "last_success_at": "2026-12-10T12:30:59.367+02:00"
   },
   "avocato": {
    "status": "ok",
@@ -260,9 +260,9 @@
    "warnings": [
     "No matching console offers returned; inspect source coverage"
    ],
-   "fetched_at": "2026-12-08T16:43:21.148+02:00",
-   "seconds": 5.4,
-   "last_success_at": "2026-12-08T16:43:21.148+02:00"
+   "fetched_at": "2026-12-10T12:31:04.973+02:00",
+   "seconds": 5.6,
+   "last_success_at": "2026-12-10T12:31:04.973+02:00"
   },
   "zaky": {
    "status": "ok",
@@ -273,9 +273,9 @@
    "warnings": [
     "No matching console offers returned; inspect source coverage"
    ],
-   "fetched_at": "2026-12-08T16:43:27.320+02:00",
-   "seconds": 6.2,
-   "last_success_at": "2026-12-08T16:43:27.320+02:00"
+   "fetched_at": "2026-12-10T12:31:11.258+02:00",
+   "seconds": 6.3,
+   "last_success_at": "2026-12-10T12:31:11.258+02:00"
   },
   "mobilaty": {
    "status": "ok",
@@ -290,30 +290,30 @@
     "No matching console offers returned; inspect source coverage"
    ],
    "products_examined": 10,
-   "fetched_at": "2026-12-08T16:44:07.041+02:00",
-   "seconds": 39.7,
-   "last_success_at": "2026-12-08T16:44:07.041+02:00"
+   "fetched_at": "2026-12-10T12:31:49.751+02:00",
+   "seconds": 38.5,
+   "last_success_at": "2026-12-10T12:31:49.751+02:00"
   },
   "gamesspot": {
    "status": "ok",
    "count": 10,
-   "in_stock": 8,
+   "in_stock": 7,
    "watch_products_examined": 10,
    "search_pages": 2,
    "product_links": 2,
    "products_examined": 2,
-   "fetched_at": "2026-12-08T16:44:12.325+02:00",
-   "seconds": 5.3,
-   "last_success_at": "2026-12-08T16:44:12.325+02:00"
+   "fetched_at": "2026-12-10T12:31:55.291+02:00",
+   "seconds": 5.5,
+   "last_success_at": "2026-12-10T12:31:55.291+02:00"
   },
   "sigmastore": {
    "status": "ok",
    "count": 12,
-   "in_stock": 12,
+   "in_stock": 10,
    "watch_products_examined": 12,
-   "fetched_at": "2026-12-08T16:44:25.739+02:00",
-   "seconds": 13.4,
-   "last_success_at": "2026-12-08T16:44:25.739+02:00"
+   "fetched_at": "2026-12-10T12:32:06.844+02:00",
+   "seconds": 11.5,
+   "last_success_at": "2026-12-10T12:32:06.844+02:00"
   },
   "gamerscolony": {
    "status": "error",
@@ -322,40 +322,40 @@
    "warnings": [
     "playstation 5 slim page 1: HTTPError: 403 Client Error: Forbidden for url: https://gamerscolony.net/wp-json/wc/store/v1/products?search=playstation+5+slim&per_page=100&page=1"
    ],
-   "fetched_at": "2026-12-08T16:44:26.092+02:00",
+   "fetched_at": "2026-12-10T12:32:07.188+02:00",
    "seconds": 0.3
   },
   "gamecave": {
    "status": "error",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://thegamecaveegypt.com/collections/playstation-5-consoles/products.json?limit=250&page=1",
-   "fetched_at": "2026-12-08T16:44:26.554+02:00",
+   "fetched_at": "2026-12-10T12:32:07.554+02:00",
    "seconds": 0.4
   },
   "ennap": {
    "status": "ok",
    "count": 11,
    "in_stock": 0,
-   "search_pages": 5,
+   "search_pages": 9,
    "product_links": 4,
    "products_examined": 4,
    "warnings": [
-    "429 Client Error: Too Many Requests for url: https://ennap.com/search?q=%D8%A8%D9%84%D8%A7%D9%8A%D8%B3%D8%AA%D9%8A%D8%B4%D9%86+5&type=product&page=1"
+    "429 Client Error: Too Many Requests for url: https://ennap.com/search?q=ps5+slim&type=product&page=1"
    ],
-   "fetched_at": "2026-12-08T16:44:32.704+02:00",
-   "seconds": 6.1,
-   "last_success_at": "2026-12-08T16:44:32.704+02:00"
+   "fetched_at": "2026-12-10T12:32:18.307+02:00",
+   "seconds": 10.7,
+   "last_success_at": "2026-12-10T12:32:18.307+02:00"
   },
   "cairodrop": {
    "status": "error",
    "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-   "fetched_at": "2026-12-08T16:44:33.266+02:00",
-   "seconds": 0.6
+   "fetched_at": "2026-12-10T12:32:19.023+02:00",
+   "seconds": 0.7
   },
   "rizkalla": {
    "status": "error",
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://riz.shop/en/collections/video-game-consoles/products.json?limit=250&page=1",
-   "fetched_at": "2026-12-08T16:44:33.760+02:00",
-   "seconds": 0.5
+   "fetched_at": "2026-12-10T12:32:19.435+02:00",
+   "seconds": 0.4
   },
   "ehab": {
    "status": "ok",
@@ -363,9 +363,9 @@
    "in_stock": 3,
    "search_pages": 4,
    "products_examined": 29,
-   "fetched_at": "2026-12-08T16:44:38.653+02:00",
-   "seconds": 4.9,
-   "last_success_at": "2026-12-08T16:44:38.653+02:00"
+   "fetched_at": "2026-12-10T12:32:22.812+02:00",
+   "seconds": 3.4,
+   "last_success_at": "2026-12-10T12:32:22.812+02:00"
   },
   "alfrensia": {
    "status": "ok",
@@ -373,20 +373,20 @@
    "in_stock": 0,
    "search_pages": 4,
    "products_examined": 17,
-   "fetched_at": "2026-12-08T16:45:04.776+02:00",
-   "seconds": 26.1,
-   "last_success_at": "2026-12-08T16:45:04.776+02:00"
+   "fetched_at": "2026-12-10T12:32:26.320+02:00",
+   "seconds": 3.5,
+   "last_success_at": "2026-12-10T12:32:26.320+02:00"
   },
   "egygamer": {
    "status": "ok",
    "count": 10,
-   "in_stock": 1,
+   "in_stock": 0,
    "search_pages": 2,
    "product_links": 12,
    "products_examined": 12,
-   "fetched_at": "2026-12-08T16:45:27.617+02:00",
-   "seconds": 22.8,
-   "last_success_at": "2026-12-08T16:45:27.617+02:00"
+   "fetched_at": "2026-12-10T12:32:40.747+02:00",
+   "seconds": 14.4,
+   "last_success_at": "2026-12-10T12:32:40.747+02:00"
   },
   "tahagame": {
    "status": "ok",
@@ -395,9 +395,9 @@
    "search_pages": 2,
    "product_links": 4,
    "products_examined": 4,
-   "fetched_at": "2026-12-08T16:45:33.094+02:00",
-   "seconds": 5.5,
-   "last_success_at": "2026-12-08T16:45:33.094+02:00"
+   "fetched_at": "2026-12-10T12:32:47.212+02:00",
+   "seconds": 6.4,
+   "last_success_at": "2026-12-10T12:32:47.212+02:00"
   },
   "imedia": {
    "status": "ok",
@@ -406,9 +406,9 @@
    "search_pages": 2,
    "product_links": 15,
    "products_examined": 15,
-   "fetched_at": "2026-12-08T16:47:20.322+02:00",
-   "seconds": 107.2,
-   "last_success_at": "2026-12-08T16:47:20.322+02:00"
+   "fetched_at": "2026-12-10T12:33:12.495+02:00",
+   "seconds": 25.3,
+   "last_success_at": "2026-12-10T12:33:12.495+02:00"
   },
   "sharafdg": {
    "status": "error",
@@ -419,7 +419,7 @@
     "Product https://egypt.sharafdg.com/product/sony-playstation-5-slim-console-2023-cd-version-white/: HTTPError: 403 Client Error: Forbidden for url: https://egypt.sharafdg.com/product/sony-playstation-5-slim-console-2023-cd-version-white/",
     "Product https://egypt.sharafdg.com/product/sony-playstation-5-slim-console-2023-digital-version-white/: HTTPError: 403 Client Error: Forbidden for url: https://egypt.sharafdg.com/product/sony-playstation-5-slim-console-2023-digital-version-white/"
    ],
-   "fetched_at": "2026-12-08T16:47:22.061+02:00",
+   "fetched_at": "2026-12-10T12:33:14.194+02:00",
    "seconds": 1.7
   },
   "aghezty": {
@@ -429,28 +429,32 @@
    "search_pages": 1,
    "product_links": 2,
    "products_examined": 2,
-   "fetched_at": "2026-12-08T16:47:24.424+02:00",
-   "seconds": 2.4,
-   "last_success_at": "2026-12-08T16:47:24.424+02:00"
+   "fetched_at": "2026-12-10T12:33:16.450+02:00",
+   "seconds": 2.3,
+   "last_success_at": "2026-12-10T12:33:16.450+02:00"
   },
   "elshennawy": {
    "status": "error",
-   "error": "RuntimeError: No console product links discovered; check search route, rendering or source configuration",
-   "search_pages": 1,
+   "error": "RuntimeError: Search https://www.elshennawy.com/index.php?path=354&route=product%2Fcategory: ConnectionError: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))",
    "product_links": 0,
-   "fetched_at": "2026-12-08T16:47:27.871+02:00",
-   "seconds": 3.4
+   "warnings": [
+    "Search https://www.elshennawy.com/index.php?path=354&route=product%2Fcategory: ConnectionError: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+   ],
+   "fetched_at": "2026-12-10T12:33:17.312+02:00",
+   "seconds": 0.9
   },
   "iklinik": {
    "status": "ok",
    "count": 1,
    "in_stock": 1,
-   "search_pages": 1,
-   "product_links": 1,
-   "products_examined": 1,
-   "fetched_at": "2026-12-08T16:47:30.548+02:00",
-   "seconds": 2.7,
-   "last_success_at": "2026-12-08T16:47:30.548+02:00"
+   "product_links": 2,
+   "products_examined": 2,
+   "warnings": [
+    "Search https://iklinikstores.com/?search=ps5: ConnectTimeout: HTTPSConnectionPool(host='iklinikstores.com', port=443): Max retries exceeded with url: /?search=ps5 (Caused by ConnectTimeoutError(<HTTPSConnection(host='iklinikstores.com', port=443) at 0x1fb6c837c90>, 'Connection to iklinikstores.com timed out. (connect timeout=30)'))"
+   ],
+   "fetched_at": "2026-12-10T12:33:40.521+02:00",
+   "seconds": 23.2,
+   "last_success_at": "2026-12-10T12:33:40.521+02:00"
   },
   "vodafone": {
    "status": "error",
@@ -459,8 +463,8 @@
    "warnings": [
     "Product https://eshop.vodafone.com.eg/en/prod/play-station-5-slim-edition-console-1-years-official-warranty: ReadTimeout: HTTPSConnectionPool(host='eshop.vodafone.com.eg', port=443): Read timed out. (read timeout=30)"
    ],
-   "fetched_at": "2026-12-08T16:48:01.992+02:00",
-   "seconds": 31.4
+   "fetched_at": "2026-12-10T12:34:12.205+02:00",
+   "seconds": 31.7
   },
   "sigma": {
    "status": "ok",
@@ -469,9 +473,9 @@
    "search_pages": 1,
    "product_links": 3,
    "products_examined": 3,
-   "fetched_at": "2026-12-08T16:48:05.104+02:00",
+   "fetched_at": "2026-12-10T12:34:15.283+02:00",
    "seconds": 3.1,
-   "last_success_at": "2026-12-08T16:48:05.104+02:00"
+   "last_success_at": "2026-12-10T12:34:15.283+02:00"
   }
  },
  "listings": [
@@ -489,9 +493,27 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:32:44.799+02:00",
+   "seen_at": "2026-12-10T12:18:51.038+02:00",
    "prev_price": 54000,
    "first_seen": "2026-12-05"
+  },
+  {
+   "id": "amazon:B08H97NYGP#Egypt-Deal",
+   "source": "amazon",
+   "store": "Amazon.eg",
+   "seller": "Egypt-Deal",
+   "title": "PlayStation 5 Digital Edition Console",
+   "url": "https://www.amazon.eg/dp/B08H97NYGP",
+   "price": 42999,
+   "old_price": null,
+   "in_stock": true,
+   "model": "digital",
+   "bundle": false,
+   "region": null,
+   "slim_confirmed": false,
+   "seen_at": "2026-12-10T12:18:51.038+02:00",
+   "prev_price": null,
+   "first_seen": "2026-12-10"
   },
   {
    "id": "noon:N70022609V",
@@ -507,27 +529,9 @@
    "bundle": false,
    "region": "International",
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:39:23.459+02:00",
-   "prev_price": 53000,
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
+   "prev_price": 54000,
    "first_seen": "2026-11-23"
-  },
-  {
-   "id": "noon:N72965255V",
-   "source": "noon",
-   "store": "Noon",
-   "seller": null,
-   "title": "Sony PlayStation 5 Slim Console (Disc Edition) - 1TB - 1Y Warranty",
-   "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-disc-edition-1tb-1y-warranty/N72965255V/p/",
-   "price": 55009,
-   "old_price": null,
-   "in_stock": true,
-   "model": "disc",
-   "bundle": false,
-   "region": null,
-   "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:39:23.459+02:00",
-   "prev_price": 55009,
-   "first_seen": "2026-11-25"
   },
   {
    "id": "noon:N70022612V",
@@ -536,15 +540,15 @@
    "seller": null,
    "title": "Sony PlayStation 5 Slim Console (International Version) Digital Edition With Controller",
    "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-international-version-digital-edition-with-controller/N70022612V/p/",
-   "price": 49699,
+   "price": 50000,
    "old_price": null,
    "in_stock": true,
    "model": "digital",
    "bundle": false,
    "region": "International",
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:39:23.459+02:00",
-   "prev_price": 50000,
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
+   "prev_price": 49699,
    "first_seen": "2026-11-15"
   },
   {
@@ -561,7 +565,7 @@
    "bundle": false,
    "region": "International",
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:39:23.459+02:00",
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
    "prev_price": 63999,
    "first_seen": "2026-11-16"
   },
@@ -572,15 +576,15 @@
    "seller": null,
    "title": "Sony PlayStation 5 Disc Version Slim Console With Controller (UAE Version)",
    "url": "https://www.noon.com/egypt-en/playstation-5-disc-version-slim-console-with-controller-uae-version/N70022611V/p/",
-   "price": 53777,
+   "price": 55000,
    "old_price": null,
    "in_stock": true,
    "model": "disc",
    "bundle": false,
    "region": "UAE",
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:39:23.459+02:00",
-   "prev_price": 53906,
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
+   "prev_price": 53777,
    "first_seen": "2026-11-25"
   },
   {
@@ -590,16 +594,34 @@
    "seller": null,
    "title": "Sony PlayStation 5 Slim Console (Digital Edition) - 825 GB - 1Y Warranty",
    "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-digital-edition-825-gb-1y-warranty/N71638633V/p/",
-   "price": 49839,
+   "price": 49455,
    "old_price": null,
    "in_stock": true,
    "model": "digital",
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:39:23.459+02:00",
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
    "prev_price": 49839,
    "first_seen": "2026-11-16"
+  },
+  {
+   "id": "noon:N72965255V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Slim Console (Disc Edition) - 1TB - 1Y Warranty",
+   "url": "https://www.noon.com/egypt-en/playstation-5-slim-console-disc-edition-1tb-1y-warranty/N72965255V/p/",
+   "price": 55009,
+   "old_price": null,
+   "in_stock": true,
+   "model": "disc",
+   "bundle": false,
+   "region": null,
+   "slim_confirmed": true,
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
+   "prev_price": 55009,
+   "first_seen": "2026-11-25"
   },
   {
    "id": "noon:N70022610V",
@@ -615,7 +637,7 @@
    "bundle": false,
    "region": "UAE",
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:39:23.459+02:00",
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
    "prev_price": 54999,
    "first_seen": "2026-11-16"
   },
@@ -633,7 +655,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:39:23.459+02:00",
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
    "prev_price": 66999,
    "first_seen": "2026-11-16"
   },
@@ -651,7 +673,7 @@
    "bundle": true,
    "region": "KSA",
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:39:23.459+02:00",
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
    "prev_price": 63999,
    "first_seen": "2026-11-15"
   },
@@ -669,7 +691,7 @@
    "bundle": false,
    "region": "International",
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:39:23.459+02:00",
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
    "prev_price": 59999,
    "first_seen": "2026-11-16"
   },
@@ -687,7 +709,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:39:23.459+02:00",
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
    "prev_price": 64999,
    "first_seen": "2026-11-23"
   },
@@ -705,7 +727,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:39:23.459+02:00",
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
    "prev_price": 65999,
    "first_seen": "2026-11-23"
   },
@@ -723,7 +745,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:39:23.459+02:00",
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
    "prev_price": 65999,
    "first_seen": "2026-11-16"
   },
@@ -741,7 +763,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:39:23.459+02:00",
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
    "prev_price": 67999,
    "first_seen": "2026-11-23"
   },
@@ -759,7 +781,7 @@
    "bundle": false,
    "region": "International",
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:39:23.459+02:00",
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
    "prev_price": 55999,
    "first_seen": "2026-11-16"
   },
@@ -777,7 +799,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:39:23.459+02:00",
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
    "prev_price": 67000,
    "first_seen": "2026-11-15"
   },
@@ -795,7 +817,7 @@
    "bundle": true,
    "region": "International",
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:39:23.459+02:00",
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
    "prev_price": 77999,
    "first_seen": "2026-11-15"
   },
@@ -813,9 +835,63 @@
    "bundle": true,
    "region": "International",
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:39:23.459+02:00",
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
    "prev_price": 76999,
    "first_seen": "2026-11-15"
+  },
+  {
+   "id": "noon:N70051745V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Slim Disc Console With Extra Wireless Controller - Purple",
+   "url": "https://www.noon.com/egypt-en/playstation-5-slim-disc-console-with-extra-wireless-controller-purple/N70051745V/p/",
+   "price": 63999,
+   "old_price": null,
+   "in_stock": true,
+   "model": "disc",
+   "bundle": true,
+   "region": null,
+   "slim_confirmed": true,
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
+   "prev_price": null,
+   "first_seen": "2026-11-23"
+  },
+  {
+   "id": "noon:N70052258V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Slim Disc Console With Extra Wireless Controller",
+   "url": "https://www.noon.com/egypt-en/playstation-5-slim-disc-console-with-extra-wireless-controller/N70052258V/p/",
+   "price": 64999,
+   "old_price": null,
+   "in_stock": true,
+   "model": "disc",
+   "bundle": true,
+   "region": null,
+   "slim_confirmed": true,
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
+   "prev_price": null,
+   "first_seen": "2026-11-21"
+  },
+  {
+   "id": "noon:N70051791V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Slim Disc Console With Extra Wireless Controller - Blue",
+   "url": "https://www.noon.com/egypt-en/playstation-5-slim-disc-console-with-extra-wireless-controller-blue/N70051791V/p/",
+   "price": 62999,
+   "old_price": null,
+   "in_stock": true,
+   "model": "disc",
+   "bundle": true,
+   "region": null,
+   "slim_confirmed": true,
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
+   "prev_price": null,
+   "first_seen": "2026-11-21"
   },
   {
    "id": "noon:N70023443V",
@@ -824,15 +900,15 @@
    "seller": null,
    "title": "Sony PlayStation 5 (UAE Version) Console Digital Version With Controller - New Model 2023",
    "url": "https://www.noon.com/egypt-en/playstation-5-uae-version-console-digital-version-with-controller-new-model-2023/N70023443V/p/",
-   "price": 49719,
+   "price": 52000,
    "old_price": null,
    "in_stock": true,
    "model": "digital",
    "bundle": false,
    "region": "UAE",
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:39:23.459+02:00",
-   "prev_price": 50933,
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
+   "prev_price": 49719,
    "first_seen": "2026-11-15"
   },
   {
@@ -842,52 +918,16 @@
    "seller": null,
    "title": "Sony PlayStation 5 (UAE Version) Console Disc Version With Controller - New Model 2023",
    "url": "https://www.noon.com/egypt-en/playstation-5-uae-version-console-disc-version-with-controller-new-model-2023/N70023437V/p/",
-   "price": 53777,
+   "price": 55000,
    "old_price": null,
    "in_stock": true,
    "model": "disc",
    "bundle": false,
    "region": "UAE",
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:39:23.459+02:00",
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
    "prev_price": 53777,
    "first_seen": "2026-11-21"
-  },
-  {
-   "id": "noon:https://www.noon.com/egypt-en/playstation-5-console-disc-version-with-controller/N40633047A/p/?o=f931ec7aa2a1c6ea",
-   "source": "noon",
-   "store": "Noon",
-   "seller": null,
-   "title": "Sony PlayStation 5 Console (Disc Version) With Controller",
-   "url": "https://www.noon.com/egypt-en/playstation-5-console-disc-version-with-controller/N40633047A/p/",
-   "price": 59999,
-   "old_price": null,
-   "in_stock": true,
-   "model": "disc",
-   "bundle": false,
-   "region": null,
-   "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:39:23.459+02:00",
-   "prev_price": 59999,
-   "first_seen": "2026-12-07"
-  },
-  {
-   "id": "noon:N70249200V",
-   "source": "noon",
-   "store": "Noon",
-   "seller": null,
-   "title": "Sony PlayStation 5 Digital Edition with EA SPORTS FC 26 Bundle",
-   "url": "https://www.noon.com/egypt-en/playstation-5-digital-edition-with-ea-sports-fc-26-bundle/N70249200V/p/",
-   "price": 56999,
-   "old_price": null,
-   "in_stock": true,
-   "model": "digital",
-   "bundle": true,
-   "region": null,
-   "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:39:23.459+02:00",
-   "prev_price": 56999,
-   "first_seen": "2026-11-15"
   },
   {
    "id": "noon:N70214356V",
@@ -903,9 +943,27 @@
    "bundle": true,
    "region": "UAE",
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:39:23.459+02:00",
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
    "prev_price": 84999,
    "first_seen": "2026-11-24"
+  },
+  {
+   "id": "noon:N70249200V",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Digital Edition with EA SPORTS FC 26 Bundle",
+   "url": "https://www.noon.com/egypt-en/playstation-5-digital-edition-with-ea-sports-fc-26-bundle/N70249200V/p/",
+   "price": 56999,
+   "old_price": null,
+   "in_stock": true,
+   "model": "digital",
+   "bundle": true,
+   "region": null,
+   "slim_confirmed": false,
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
+   "prev_price": 56999,
+   "first_seen": "2026-11-15"
   },
   {
    "id": "noon:N70211795V",
@@ -921,9 +979,45 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:39:23.459+02:00",
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
    "prev_price": 84999,
    "first_seen": "2026-11-24"
+  },
+  {
+   "id": "noon:https://www.noon.com/egypt-en/playstation-5-console-disc-version-with-controller/N40633047A/p/?o=f931ec7aa2a1c6ea",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Console (Disc Version) With Controller",
+   "url": "https://www.noon.com/egypt-en/playstation-5-console-disc-version-with-controller/N40633047A/p/",
+   "price": 59999,
+   "old_price": null,
+   "in_stock": true,
+   "model": "disc",
+   "bundle": false,
+   "region": null,
+   "slim_confirmed": false,
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
+   "prev_price": 59999,
+   "first_seen": "2026-12-07"
+  },
+  {
+   "id": "noon:https://www.noon.com/egypt-en/playstation-5-digital-edition-console-with-extra-blue-controller/N53314496A/p/?o=c9c7bba09c4f96ec",
+   "source": "noon",
+   "store": "Noon",
+   "seller": null,
+   "title": "Sony PlayStation 5 Digital Edition Console With Extra Blue Controller",
+   "url": "https://www.noon.com/egypt-en/playstation-5-digital-edition-console-with-extra-blue-controller/N53314496A/p/",
+   "price": 53650,
+   "old_price": null,
+   "in_stock": true,
+   "model": "digital",
+   "bundle": true,
+   "region": null,
+   "slim_confirmed": false,
+   "seen_at": "2026-12-10T12:26:48.534+02:00",
+   "prev_price": null,
+   "first_seen": "2026-11-15"
   },
   {
    "id": "carrefour:/mafegy/en/ps5/sony-playstation-5-console-ps5-disc-version-with-controller/p/0659359108723",
@@ -939,8 +1033,8 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:39:45.720+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:27:10.955+02:00",
+   "prev_price": 50000,
    "first_seen": "2026-11-24"
   },
   {
@@ -950,15 +1044,15 @@
    "seller": null,
    "title": "Sony Playstation 5 Slim 1 TB ,1 Controllers ,White - with DualSense Wireless Controller",
    "url": "https://btech.com/en/p/sony-playstation-5-slim-1tb-ssd-with-dualsense-wireless-controller-white",
-   "price": 55500,
+   "price": 55440,
    "old_price": null,
    "in_stock": true,
    "model": "disc",
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:40:01.050+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:27:23.587+02:00",
+   "prev_price": 55500,
    "first_seen": "2026-11-15"
   },
   {
@@ -975,8 +1069,8 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:40:01.050+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:27:23.587+02:00",
+   "prev_price": 61999,
    "first_seen": "2026-11-15"
   },
   {
@@ -993,8 +1087,8 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:40:01.050+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:27:23.587+02:00",
+   "prev_price": 67990,
    "first_seen": "2026-11-15"
   },
   {
@@ -1011,8 +1105,8 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:40:01.050+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:27:23.587+02:00",
+   "prev_price": 58999,
    "first_seen": "2026-11-15"
   },
   {
@@ -1029,8 +1123,8 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:40:01.050+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:27:23.587+02:00",
+   "prev_price": 70900,
    "first_seen": "2026-11-15"
   },
   {
@@ -1047,8 +1141,8 @@
    "bundle": true,
    "region": "KSA",
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:40:01.050+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:27:23.587+02:00",
+   "prev_price": 59990,
    "first_seen": "2026-11-15"
   },
   {
@@ -1065,8 +1159,8 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:40:01.050+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:27:23.587+02:00",
+   "prev_price": 58999,
    "first_seen": "2026-11-15"
   },
   {
@@ -1083,8 +1177,8 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:40:01.050+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:27:23.587+02:00",
+   "prev_price": 70900,
    "first_seen": "2026-11-15"
   },
   {
@@ -1101,8 +1195,8 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:40:01.050+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:27:23.587+02:00",
+   "prev_price": 68999,
    "first_seen": "2026-11-23"
   },
   {
@@ -1119,8 +1213,8 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:40:01.050+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:27:23.587+02:00",
+   "prev_price": 61999,
    "first_seen": "2026-11-15"
   },
   {
@@ -1137,8 +1231,8 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:40:01.050+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:27:23.587+02:00",
+   "prev_price": 61999,
    "first_seen": "2026-11-15"
   },
   {
@@ -1148,15 +1242,15 @@
    "seller": null,
    "title": "Sony Playstation 5 Disc Slim 1 TB ,1 Controllers ,White - CFI-2116",
    "url": "https://btech.com/en/p/sony-ps-5-disc-slim-uae-1tb-ssd-wireless-controller",
-   "price": 49510,
+   "price": 61999,
    "old_price": null,
    "in_stock": true,
    "model": "disc",
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:40:01.050+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:27:23.587+02:00",
+   "prev_price": 49510,
    "first_seen": "2026-11-23"
   },
   {
@@ -1173,8 +1267,8 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:40:01.050+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:27:23.587+02:00",
+   "prev_price": 63999,
    "first_seen": "2026-11-15"
   },
   {
@@ -1191,8 +1285,8 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:40:01.050+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:27:23.587+02:00",
+   "prev_price": 61999,
    "first_seen": "2026-11-15"
   },
   {
@@ -1209,8 +1303,8 @@
    "bundle": true,
    "region": "International",
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:40:01.050+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:27:23.587+02:00",
+   "prev_price": 62999,
    "first_seen": "2026-11-15"
   },
   {
@@ -1227,8 +1321,8 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:40:01.050+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:27:23.587+02:00",
+   "prev_price": 69999,
    "first_seen": "2026-12-05"
   },
   {
@@ -1245,8 +1339,8 @@
    "bundle": true,
    "region": "UAE",
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:40:01.050+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:27:23.587+02:00",
+   "prev_price": 59999,
    "first_seen": "2026-11-17"
   },
   {
@@ -1263,8 +1357,8 @@
    "bundle": true,
    "region": "UAE",
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:40:01.050+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:27:23.587+02:00",
+   "prev_price": 58999,
    "first_seen": "2026-12-08"
   },
   {
@@ -1276,13 +1370,13 @@
    "url": "https://www.raneen.com/en/sony-playstation-5-slim-disc-edition-console-with-controller-1tb-ssd-uae-version-cfi-2000-white",
    "price": 55014,
    "old_price": null,
-   "in_stock": true,
+   "in_stock": false,
    "model": "disc",
    "bundle": false,
    "region": "UAE",
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:40:14.496+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:27:36.635+02:00",
+   "prev_price": 55014,
    "first_seen": "2026-11-15"
   },
   {
@@ -1299,7 +1393,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:40:27.093+02:00",
+   "seen_at": "2026-12-10T12:27:46.200+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -1317,8 +1411,8 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:41:16.029+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:28:33.164+02:00",
+   "prev_price": 52899,
    "first_seen": "2026-11-15"
   },
   {
@@ -1335,8 +1429,8 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:41:16.029+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:28:33.164+02:00",
+   "prev_price": 47899,
    "first_seen": "2026-11-15"
   },
   {
@@ -1353,7 +1447,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:41:16.029+02:00",
+   "seen_at": "2026-12-10T12:28:33.164+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -1371,7 +1465,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:41:16.029+02:00",
+   "seen_at": "2026-12-10T12:28:33.164+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -1389,7 +1483,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:41:16.029+02:00",
+   "seen_at": "2026-12-10T12:28:33.164+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -1407,7 +1501,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:41:16.029+02:00",
+   "seen_at": "2026-12-10T12:28:33.164+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -1425,7 +1519,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:41:16.029+02:00",
+   "seen_at": "2026-12-10T12:28:33.164+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -1443,7 +1537,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:41:16.029+02:00",
+   "seen_at": "2026-12-10T12:28:33.164+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -1461,7 +1555,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:41:16.029+02:00",
+   "seen_at": "2026-12-10T12:28:33.164+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -1479,7 +1573,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:41:16.029+02:00",
+   "seen_at": "2026-12-10T12:28:33.164+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -1497,7 +1591,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:41:16.029+02:00",
+   "seen_at": "2026-12-10T12:28:33.164+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -1515,7 +1609,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:41:16.029+02:00",
+   "seen_at": "2026-12-10T12:28:33.164+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -1533,7 +1627,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:41:16.029+02:00",
+   "seen_at": "2026-12-10T12:28:33.164+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -1551,7 +1645,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:41:16.029+02:00",
+   "seen_at": "2026-12-10T12:28:33.164+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -1569,7 +1663,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:41:16.029+02:00",
+   "seen_at": "2026-12-10T12:28:33.164+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -1587,7 +1681,7 @@
    "bundle": false,
    "region": "International",
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:41:16.029+02:00",
+   "seen_at": "2026-12-10T12:28:33.164+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -1605,7 +1699,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:41:16.029+02:00",
+   "seen_at": "2026-12-10T12:28:33.164+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -1623,7 +1717,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:41:16.029+02:00",
+   "seen_at": "2026-12-10T12:28:33.164+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -1641,7 +1735,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:41:16.029+02:00",
+   "seen_at": "2026-12-10T12:28:33.164+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -1659,7 +1753,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:41:16.029+02:00",
+   "seen_at": "2026-12-10T12:28:33.164+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -1677,7 +1771,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:41:16.029+02:00",
+   "seen_at": "2026-12-10T12:28:33.164+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -1695,7 +1789,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:41:55.139+02:00",
+   "seen_at": "2026-12-10T12:29:27.589+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -1713,7 +1807,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:41:55.139+02:00",
+   "seen_at": "2026-12-10T12:29:27.589+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -1731,8 +1825,8 @@
    "bundle": false,
    "region": "Middle East",
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:41:55.139+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:29:27.589+02:00",
+   "prev_price": 45000,
    "first_seen": "2026-11-15"
   },
   {
@@ -1749,223 +1843,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:41:55.139+02:00",
-   "prev_price": null,
-   "first_seen": "2026-11-15"
-  },
-  {
-   "id": "shamy:39961844809824",
-   "source": "shamy",
-   "store": "Shamy Stores",
-   "seller": null,
-   "title": "PlayStation 5 Slim – Disc Edition 1Y Warranty",
-   "url": "https://shamystores.com/products/ps5-slim-disc-edition",
-   "price": 53990,
-   "old_price": 57990,
-   "in_stock": true,
-   "model": "disc",
-   "bundle": false,
-   "region": null,
-   "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:42:22.279+02:00",
-   "prev_price": null,
-   "first_seen": "2026-11-15"
-  },
-  {
-   "id": "shamy:42745779355744",
-   "source": "shamy",
-   "store": "Shamy Stores",
-   "seller": null,
-   "title": "PlayStation 5 Digital Edition – Fortnite Flowering Chaos Holiday Bundle",
-   "url": "https://shamystores.com/products/ps5-digital-fortnite-edition",
-   "price": 50490,
-   "old_price": 54490,
-   "in_stock": true,
-   "model": "digital",
-   "bundle": true,
-   "region": null,
-   "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:42:22.279+02:00",
-   "prev_price": null,
-   "first_seen": "2026-11-15"
-  },
-  {
-   "id": "shamy:42414945828960",
-   "source": "shamy",
-   "store": "Shamy Stores",
-   "seller": null,
-   "title": "PlayStation 5 Slim – Disc Edition (Matte) 1Y Warranty",
-   "url": "https://shamystores.com/products/ps5-slim-disc-matte-1y-warranty",
-   "price": 53990,
-   "old_price": 57990,
-   "in_stock": true,
-   "model": "disc",
-   "bundle": false,
-   "region": null,
-   "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:42:22.279+02:00",
-   "prev_price": null,
-   "first_seen": "2026-11-15"
-  },
-  {
-   "id": "shamy:42428642000992",
-   "source": "shamy",
-   "store": "Shamy Stores",
-   "seller": null,
-   "title": "PlayStation 5 Slim Matte 825GB – Digital Edition 1 Year Warranty",
-   "url": "https://shamystores.com/products/ps5-slim-digital-825gb",
-   "price": 49990,
-   "old_price": 53990,
-   "in_stock": true,
-   "model": "digital",
-   "bundle": false,
-   "region": null,
-   "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:42:22.279+02:00",
-   "prev_price": null,
-   "first_seen": "2026-11-15"
-  },
-  {
-   "id": "shamy:67678903664736",
-   "source": "shamy",
-   "store": "Shamy Stores",
-   "seller": null,
-   "title": "PS5 Digital Bundle – (Digital) Console + 10 Digital Games Pri",
-   "url": "https://shamystores.com/products/ps5-digital-bundle-10-digital-games?variant=67678903664736",
-   "price": 50990,
-   "old_price": 54990,
-   "in_stock": true,
-   "model": "digital",
-   "bundle": true,
-   "region": null,
-   "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:42:22.279+02:00",
-   "prev_price": null,
-   "first_seen": "2026-11-15"
-  },
-  {
-   "id": "shamy:67678903697504",
-   "source": "shamy",
-   "store": "Shamy Stores",
-   "seller": null,
-   "title": "PS5 Digital Bundle – (Digital) Console + 10 Digital Games Sec",
-   "url": "https://shamystores.com/products/ps5-digital-bundle-10-digital-games?variant=67678903697504",
-   "price": 50990,
-   "old_price": 54990,
-   "in_stock": false,
-   "model": "digital",
-   "bundle": true,
-   "region": null,
-   "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:42:22.279+02:00",
-   "prev_price": null,
-   "first_seen": "2026-11-15"
-  },
-  {
-   "id": "shamy:67678903763040",
-   "source": "shamy",
-   "store": "Shamy Stores",
-   "seller": null,
-   "title": "PS5 Digital Bundle – (Physical) Console + 10 Digital Games Pri",
-   "url": "https://shamystores.com/products/ps5-digital-bundle-physical-console-10-digital-games?variant=67678903763040",
-   "price": 55990,
-   "old_price": 59990,
-   "in_stock": true,
-   "model": "digital",
-   "bundle": true,
-   "region": null,
-   "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:42:22.279+02:00",
-   "prev_price": null,
-   "first_seen": "2026-11-15"
-  },
-  {
-   "id": "shamy:67678903795808",
-   "source": "shamy",
-   "store": "Shamy Stores",
-   "seller": null,
-   "title": "PS5 Digital Bundle – (Physical) Console + 10 Digital Games Sec",
-   "url": "https://shamystores.com/products/ps5-digital-bundle-physical-console-10-digital-games?variant=67678903795808",
-   "price": 55990,
-   "old_price": 59990,
-   "in_stock": false,
-   "model": "digital",
-   "bundle": true,
-   "region": null,
-   "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:42:22.279+02:00",
-   "prev_price": null,
-   "first_seen": "2026-11-15"
-  },
-  {
-   "id": "shamy:39969768636512",
-   "source": "shamy",
-   "store": "Shamy Stores",
-   "seller": null,
-   "title": "PlayStation 5 Slim ( Disc Edition ) 1 Year Warranty",
-   "url": "https://shamystores.com/products/playstation-5-slim-disc-edition-1y-warranty",
-   "price": 42990,
-   "old_price": null,
-   "in_stock": false,
-   "model": "disc",
-   "bundle": false,
-   "region": null,
-   "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:42:22.279+02:00",
-   "prev_price": null,
-   "first_seen": "2026-11-15"
-  },
-  {
-   "id": "shamy:40433616978016",
-   "source": "shamy",
-   "store": "Shamy Stores",
-   "seller": null,
-   "title": "PlayStation 5 Slim ( Digital Edition ) 1 Year Warranty",
-   "url": "https://shamystores.com/products/playstation-5-slim-digital-edition-1y-warranty",
-   "price": 49990,
-   "old_price": 53990,
-   "in_stock": false,
-   "model": "digital",
-   "bundle": false,
-   "region": null,
-   "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:42:22.279+02:00",
-   "prev_price": null,
-   "first_seen": "2026-11-15"
-  },
-  {
-   "id": "shamy:67600443310176",
-   "source": "shamy",
-   "store": "Shamy Stores",
-   "seller": null,
-   "title": "PS5 Slim Digital Edition – Wolverine Limited Edition",
-   "url": "https://shamystores.com/products/ps5-slim-digital-wolverine-edition",
-   "price": 58490,
-   "old_price": null,
-   "in_stock": false,
-   "model": "digital",
-   "bundle": true,
-   "region": null,
-   "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:42:22.279+02:00",
-   "prev_price": null,
-   "first_seen": "2026-11-15"
-  },
-  {
-   "id": "shamy:43009306001504",
-   "source": "shamy",
-   "store": "Shamy Stores",
-   "seller": null,
-   "title": "PlayStation 5 Slim Disc Console – Ghost of Yōtei Limited Edition",
-   "url": "https://shamystores.com/products/ps5-slim-disc-ghost-of-yotei-limited-edition",
-   "price": 57490,
-   "old_price": null,
-   "in_stock": false,
-   "model": "disc",
-   "bundle": true,
-   "region": null,
-   "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:42:22.279+02:00",
+   "seen_at": "2026-12-10T12:29:27.589+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -1983,8 +1861,8 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:42:33.757+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:30:09.136+02:00",
+   "prev_price": 56999,
    "first_seen": "2026-11-15"
   },
   {
@@ -2001,7 +1879,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:42:33.757+02:00",
+   "seen_at": "2026-12-10T12:30:09.136+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -2019,7 +1897,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:42:33.757+02:00",
+   "seen_at": "2026-12-10T12:30:09.136+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -2037,7 +1915,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:42:33.757+02:00",
+   "seen_at": "2026-12-10T12:30:09.136+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -2055,7 +1933,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:42:33.757+02:00",
+   "seen_at": "2026-12-10T12:30:09.136+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -2073,8 +1951,8 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:42:45.096+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:30:22.996+02:00",
+   "prev_price": 45999,
    "first_seen": "2026-11-28"
   },
   {
@@ -2091,8 +1969,8 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:42:45.096+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:30:22.996+02:00",
+   "prev_price": 49499,
    "first_seen": "2026-11-15"
   },
   {
@@ -2109,26 +1987,8 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:42:56.853+02:00",
-   "prev_price": null,
-   "first_seen": "2026-11-15"
-  },
-  {
-   "id": "miami:14441",
-   "source": "miami",
-   "store": "Miami Centers",
-   "seller": null,
-   "title": "PLAYSTATION 5 SLIM 1 TB",
-   "url": "https://miamicenters.com/product/playstation-5-slim-1-tb/",
-   "price": 55500,
-   "old_price": null,
-   "in_stock": false,
-   "model": "disc",
-   "bundle": false,
-   "region": null,
-   "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:43:04.692+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:30:37.980+02:00",
+   "prev_price": 58330,
    "first_seen": "2026-11-15"
   },
   {
@@ -2145,7 +2005,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:43:13.224+02:00",
+   "seen_at": "2026-12-10T12:30:56.617+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -2163,7 +2023,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:43:13.224+02:00",
+   "seen_at": "2026-12-10T12:30:56.617+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -2181,7 +2041,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:43:13.224+02:00",
+   "seen_at": "2026-12-10T12:30:56.617+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -2199,8 +2059,8 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:43:13.224+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:30:56.617+02:00",
+   "prev_price": 50000,
    "first_seen": "2026-11-15"
   },
   {
@@ -2212,12 +2072,12 @@
    "url": "https://ts3era.com/product/playstation-5-console-%d8%a8%d9%84%d8%a7%d9%8a-%d8%b3%d8%aa%d9%8a%d8%b4%d9%86-5-%d8%a8%d9%88%d8%ad%d8%af%d8%a9-%d8%aa%d8%ad%d9%83%d9%85-%d9%84%d8%a7%d8%b3%d9%84%d9%83%d9%8a%d8%a9-%d9%85%d9%86-%d8%b3/",
    "price": 46000,
    "old_price": null,
-   "in_stock": false,
+   "in_stock": true,
    "model": "disc",
    "bundle": false,
    "region": null,
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:43:13.224+02:00",
+   "seen_at": "2026-12-10T12:30:56.617+02:00",
    "prev_price": null,
    "first_seen": "2026-11-25"
   },
@@ -2228,14 +2088,14 @@
    "seller": null,
    "title": "Sony PlayStation 5 Digital Edition Console – سوني بلاي ستيشن 5 (النسخة الديجيتال) مع ذراع ألعاب لاسلكي سوني دوال سينس",
    "url": "https://ts3era.com/product/sony-playstation-5-console-%d8%b3%d9%88%d9%86%d9%8a-%d8%a8%d9%84%d8%a7%d9%8a-%d8%b3%d8%aa%d9%8a%d8%b4%d9%86-5-%d8%a7%d9%84%d9%86%d8%b3%d8%ae%d8%a9-%d8%a7%d9%84%d8%af%d9%8a%d8%ac%d9%8a%d8%aa%d8%a7/",
-   "price": 29999,
+   "price": 58999,
    "old_price": null,
-   "in_stock": false,
+   "in_stock": true,
    "model": "digital",
    "bundle": true,
    "region": null,
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:43:13.224+02:00",
+   "seen_at": "2026-12-10T12:30:56.617+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -2253,8 +2113,8 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:43:15.765+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:30:59.367+02:00",
+   "prev_price": 55000,
    "first_seen": "2026-11-15"
   },
   {
@@ -2270,8 +2130,8 @@
    "slim_confirmed": true,
    "price": 43000,
    "in_stock": true,
-   "seen_at": "2026-12-08T16:44:12.325+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:31:55.291+02:00",
+   "prev_price": 43000,
    "first_seen": "2026-12-02"
   },
   {
@@ -2287,8 +2147,8 @@
    "slim_confirmed": true,
    "price": 41000,
    "in_stock": true,
-   "seen_at": "2026-12-08T16:44:12.325+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:31:55.291+02:00",
+   "prev_price": 41000,
    "first_seen": "2026-12-02"
   },
   {
@@ -2304,8 +2164,8 @@
    "slim_confirmed": false,
    "price": 37000,
    "in_stock": true,
-   "seen_at": "2026-12-08T16:44:12.325+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:31:55.291+02:00",
+   "prev_price": 37000,
    "first_seen": "2026-12-02"
   },
   {
@@ -2321,8 +2181,8 @@
    "slim_confirmed": false,
    "price": 36000,
    "in_stock": true,
-   "seen_at": "2026-12-08T16:44:12.325+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:31:55.291+02:00",
+   "prev_price": 36000,
    "first_seen": "2026-12-02"
   },
   {
@@ -2338,8 +2198,8 @@
    "slim_confirmed": true,
    "price": 40000,
    "in_stock": true,
-   "seen_at": "2026-12-08T16:44:12.325+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:31:55.291+02:00",
+   "prev_price": 40000,
    "first_seen": "2026-12-02"
   },
   {
@@ -2355,8 +2215,8 @@
    "slim_confirmed": true,
    "price": 38000,
    "in_stock": true,
-   "seen_at": "2026-12-08T16:44:12.325+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:31:55.291+02:00",
+   "prev_price": 38000,
    "first_seen": "2026-12-02"
   },
   {
@@ -2372,8 +2232,8 @@
    "slim_confirmed": true,
    "price": 47500,
    "in_stock": true,
-   "seen_at": "2026-12-08T16:44:12.325+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:31:55.291+02:00",
+   "prev_price": 47500,
    "first_seen": "2026-11-15"
   },
   {
@@ -2388,9 +2248,9 @@
    "bundle": true,
    "slim_confirmed": true,
    "price": 46500,
-   "in_stock": true,
-   "seen_at": "2026-12-08T16:44:12.325+02:00",
-   "prev_price": null,
+   "in_stock": false,
+   "seen_at": "2026-12-10T12:31:55.291+02:00",
+   "prev_price": 46500,
    "first_seen": "2026-11-15"
   },
   {
@@ -2407,7 +2267,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:44:12.325+02:00",
+   "seen_at": "2026-12-10T12:31:55.291+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -2425,7 +2285,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:44:12.325+02:00",
+   "seen_at": "2026-12-10T12:31:55.291+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -2442,8 +2302,8 @@
    "slim_confirmed": true,
    "price": 55000,
    "in_stock": true,
-   "seen_at": "2026-12-08T16:44:25.739+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:32:06.844+02:00",
+   "prev_price": 55000,
    "first_seen": "2026-12-02"
   },
   {
@@ -2459,8 +2319,8 @@
    "slim_confirmed": true,
    "price": 52000,
    "in_stock": true,
-   "seen_at": "2026-12-08T16:44:25.739+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:32:06.844+02:00",
+   "prev_price": 52000,
    "first_seen": "2026-12-02"
   },
   {
@@ -2476,8 +2336,8 @@
    "slim_confirmed": true,
    "price": 47000,
    "in_stock": true,
-   "seen_at": "2026-12-08T16:44:25.739+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:32:06.844+02:00",
+   "prev_price": 47000,
    "first_seen": "2026-12-02"
   },
   {
@@ -2493,8 +2353,8 @@
    "slim_confirmed": true,
    "price": 44000,
    "in_stock": true,
-   "seen_at": "2026-12-08T16:44:25.739+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:32:06.844+02:00",
+   "prev_price": 44000,
    "first_seen": "2026-12-02"
   },
   {
@@ -2510,8 +2370,8 @@
    "slim_confirmed": true,
    "price": 43000,
    "in_stock": true,
-   "seen_at": "2026-12-08T16:44:25.739+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:32:06.844+02:00",
+   "prev_price": 43000,
    "first_seen": "2026-12-02"
   },
   {
@@ -2526,9 +2386,9 @@
    "bundle": true,
    "slim_confirmed": true,
    "price": 42000,
-   "in_stock": true,
-   "seen_at": "2026-12-08T16:44:25.739+02:00",
-   "prev_price": null,
+   "in_stock": false,
+   "seen_at": "2026-12-10T12:32:06.844+02:00",
+   "prev_price": 42000,
    "first_seen": "2026-12-02"
   },
   {
@@ -2544,8 +2404,8 @@
    "slim_confirmed": true,
    "price": 41000,
    "in_stock": true,
-   "seen_at": "2026-12-08T16:44:25.739+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:32:06.844+02:00",
+   "prev_price": 41000,
    "first_seen": "2026-12-02"
   },
   {
@@ -2561,8 +2421,8 @@
    "slim_confirmed": true,
    "price": 41000,
    "in_stock": true,
-   "seen_at": "2026-12-08T16:44:25.739+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:32:06.844+02:00",
+   "prev_price": 41000,
    "first_seen": "2026-12-02"
   },
   {
@@ -2578,8 +2438,8 @@
    "slim_confirmed": true,
    "price": 40000,
    "in_stock": true,
-   "seen_at": "2026-12-08T16:44:25.739+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:32:06.844+02:00",
+   "prev_price": 40000,
    "first_seen": "2026-12-02"
   },
   {
@@ -2595,8 +2455,8 @@
    "slim_confirmed": false,
    "price": 39000,
    "in_stock": true,
-   "seen_at": "2026-12-08T16:44:25.739+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:32:06.844+02:00",
+   "prev_price": 39000,
    "first_seen": "2026-12-02"
   },
   {
@@ -2611,9 +2471,9 @@
    "bundle": false,
    "slim_confirmed": true,
    "price": 39000,
-   "in_stock": true,
-   "seen_at": "2026-12-08T16:44:25.739+02:00",
-   "prev_price": null,
+   "in_stock": false,
+   "seen_at": "2026-12-10T12:32:06.844+02:00",
+   "prev_price": 39000,
    "first_seen": "2026-12-02"
   },
   {
@@ -2629,8 +2489,8 @@
    "slim_confirmed": false,
    "price": 36000,
    "in_stock": true,
-   "seen_at": "2026-12-08T16:44:25.739+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:32:06.844+02:00",
+   "prev_price": 36000,
    "first_seen": "2026-12-02"
   },
   {
@@ -2647,7 +2507,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:44:32.704+02:00",
+   "seen_at": "2026-12-10T12:32:18.307+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -2665,7 +2525,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:44:32.704+02:00",
+   "seen_at": "2026-12-10T12:32:18.307+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -2683,7 +2543,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:44:32.704+02:00",
+   "seen_at": "2026-12-10T12:32:18.307+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -2701,7 +2561,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:44:32.704+02:00",
+   "seen_at": "2026-12-10T12:32:18.307+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -2719,7 +2579,7 @@
    "bundle": false,
    "region": "Middle East",
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:44:32.704+02:00",
+   "seen_at": "2026-12-10T12:32:18.307+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -2737,7 +2597,7 @@
    "bundle": true,
    "region": "Middle East",
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:44:32.704+02:00",
+   "seen_at": "2026-12-10T12:32:18.307+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -2755,7 +2615,7 @@
    "bundle": false,
    "region": "Middle East",
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:44:32.704+02:00",
+   "seen_at": "2026-12-10T12:32:18.307+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -2773,7 +2633,7 @@
    "bundle": true,
    "region": "Middle East",
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:44:32.704+02:00",
+   "seen_at": "2026-12-10T12:32:18.307+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -2791,7 +2651,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:44:32.704+02:00",
+   "seen_at": "2026-12-10T12:32:18.307+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -2809,7 +2669,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:44:32.704+02:00",
+   "seen_at": "2026-12-10T12:32:18.307+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -2827,7 +2687,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:44:32.704+02:00",
+   "seen_at": "2026-12-10T12:32:18.307+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -2838,15 +2698,15 @@
    "seller": null,
    "title": "SONY PS5 DIGITAL EDITION SLIM R1 825GB CFI-2116",
    "url": "https://www.ehabgroup.com/shop/sony-ps5-digital-edition-slim-r1-825gb-cfi-2116/",
-   "price": 52990,
-   "old_price": 53549,
+   "price": 52490,
+   "old_price": null,
    "in_stock": true,
    "model": "digital",
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:44:38.653+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:32:22.812+02:00",
+   "prev_price": 52990,
    "first_seen": "2026-11-23"
   },
   {
@@ -2856,15 +2716,15 @@
    "seller": null,
    "title": "SONY PS5 STANDARD SLIM – GHOST OF YOTEI LIMITED EDITION 1TB BLACK",
    "url": "https://www.ehabgroup.com/shop/sony-ps5-standard-slim-ghost-of-yotei-limited-edition-1tb-black/",
-   "price": 58490,
-   "old_price": 61999,
+   "price": 57990,
+   "old_price": null,
    "in_stock": true,
    "model": "disc",
    "bundle": true,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:44:38.653+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:32:22.812+02:00",
+   "prev_price": 58490,
    "first_seen": "2026-11-15"
   },
   {
@@ -2874,15 +2734,15 @@
    "seller": null,
    "title": "SONY PS5 STANDARD EDITION SLIM",
    "url": "https://www.ehabgroup.com/shop/sony-ps5-standard-edition-slim/",
-   "price": 57490,
-   "old_price": 59999,
+   "price": 56490,
+   "old_price": null,
    "in_stock": true,
    "model": "disc",
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:44:38.653+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:32:22.812+02:00",
+   "prev_price": 57490,
    "first_seen": "2026-11-15"
   },
   {
@@ -2899,7 +2759,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:45:04.776+02:00",
+   "seen_at": "2026-12-10T12:32:26.320+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -2917,7 +2777,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:45:04.776+02:00",
+   "seen_at": "2026-12-10T12:32:26.320+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -2935,25 +2795,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:45:04.776+02:00",
-   "prev_price": null,
-   "first_seen": "2026-11-15"
-  },
-  {
-   "id": "egygamer:https://egygamer.com/en/new-playstation-5-disc-version-console.html",
-   "source": "egygamer",
-   "store": "EgyGamer",
-   "seller": null,
-   "title": "PlayStation 5 Slim Disc Version",
-   "url": "https://egygamer.com/en/new-playstation-5-disc-version-console.html",
-   "price": 48500,
-   "old_price": null,
-   "in_stock": true,
-   "model": "disc",
-   "bundle": false,
-   "region": null,
-   "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:45:27.617+02:00",
+   "seen_at": "2026-12-10T12:32:26.320+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -2971,7 +2813,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:45:27.617+02:00",
+   "seen_at": "2026-12-10T12:32:40.747+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -2989,7 +2831,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:45:27.617+02:00",
+   "seen_at": "2026-12-10T12:32:40.747+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -3007,7 +2849,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:45:27.617+02:00",
+   "seen_at": "2026-12-10T12:32:40.747+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -3025,7 +2867,7 @@
    "bundle": true,
    "region": "UAE",
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:45:27.617+02:00",
+   "seen_at": "2026-12-10T12:32:40.747+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -3043,7 +2885,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:45:27.617+02:00",
+   "seen_at": "2026-12-10T12:32:40.747+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -3061,7 +2903,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:45:27.617+02:00",
+   "seen_at": "2026-12-10T12:32:40.747+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -3079,7 +2921,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:45:27.617+02:00",
+   "seen_at": "2026-12-10T12:32:40.747+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -3097,7 +2939,7 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:45:27.617+02:00",
+   "seen_at": "2026-12-10T12:32:40.747+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -3115,7 +2957,25 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": false,
-   "seen_at": "2026-12-08T16:45:27.617+02:00",
+   "seen_at": "2026-12-10T12:32:40.747+02:00",
+   "prev_price": null,
+   "first_seen": "2026-11-15"
+  },
+  {
+   "id": "egygamer:https://egygamer.com/en/playstationr5-digital-edition-ea-sports-fc-26-bundle.html",
+   "source": "egygamer",
+   "store": "EgyGamer",
+   "seller": null,
+   "title": "PlayStation®5 Digital Edition – EA SPORTS FC 26 Bundle",
+   "url": "https://egygamer.com/en/playstationr5-digital-edition-ea-sports-fc-26-bundle.html",
+   "price": 37999,
+   "old_price": null,
+   "in_stock": false,
+   "model": "digital",
+   "bundle": true,
+   "region": null,
+   "slim_confirmed": false,
+   "seen_at": "2026-12-10T12:32:40.747+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -3133,8 +2993,8 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:45:33.094+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:32:47.212+02:00",
+   "prev_price": 46750,
    "first_seen": "2026-11-15"
   },
   {
@@ -3151,8 +3011,8 @@
    "bundle": true,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:45:33.094+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:32:47.212+02:00",
+   "prev_price": 56000,
    "first_seen": "2026-12-08"
   },
   {
@@ -3169,7 +3029,7 @@
    "bundle": false,
    "region": "International",
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:47:20.322+02:00",
+   "seen_at": "2026-12-10T12:33:12.495+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -3187,8 +3047,8 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:47:20.322+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:33:12.495+02:00",
+   "prev_price": 51499,
    "first_seen": "2026-11-15"
   },
   {
@@ -3205,8 +3065,8 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:47:20.322+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:33:12.495+02:00",
+   "prev_price": 57499,
    "first_seen": "2026-11-15"
   },
   {
@@ -3223,7 +3083,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:47:24.424+02:00",
+   "seen_at": "2026-12-10T12:33:16.450+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -3241,7 +3101,7 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:47:24.424+02:00",
+   "seen_at": "2026-12-10T12:33:16.450+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   },
@@ -3252,15 +3112,15 @@
    "seller": null,
    "title": "Sony PlayStation 5 Slim Standard Edition — 1TB, White",
    "url": "https://iklinikstores.com/product?slug=sony-playstation-5-slim-standard-edition&combination_id=804",
-   "price": 52200,
+   "price": 51600,
    "old_price": null,
    "in_stock": true,
    "model": "disc",
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:47:30.548+02:00",
-   "prev_price": null,
+   "seen_at": "2026-12-10T12:33:40.521+02:00",
+   "prev_price": 52200,
    "first_seen": "2026-11-15"
   },
   {
@@ -3277,12 +3137,12 @@
    "bundle": false,
    "region": null,
    "slim_confirmed": true,
-   "seen_at": "2026-12-08T16:48:05.104+02:00",
+   "seen_at": "2026-12-10T12:34:15.283+02:00",
    "prev_price": null,
    "first_seen": "2026-11-15"
   }
  ],
- "generated_at": "2026-12-08T16:48:05+02:00",
+ "generated_at": "2026-12-10T12:34:22+02:00",
  "tracked_products": [
   {
    "id": "gamesspot:https://gamesspoteg.com/en/products/235/",
@@ -3528,6 +3388,56 @@
  "stats": {
   "digital": {
    "console": {
+    "count": 13,
+    "stores": 8,
+    "min": 45999,
+    "max": 66999,
+    "median": 50000,
+    "avg": 52738,
+    "common": 47000,
+    "common_count": 2,
+    "cheapest_id": "tharaa:44274086772788"
+   },
+   "all": {
+    "count": 21,
+    "stores": 8,
+    "min": 45999,
+    "max": 70900,
+    "median": 55999,
+    "avg": 55880,
+    "common": 59000,
+    "common_count": 3,
+    "cheapest_id": "tharaa:44274086772788"
+   }
+  },
+  "disc": {
+   "console": {
+    "count": 21,
+    "stores": 11,
+    "min": 45000,
+    "max": 69999,
+    "median": 56490,
+    "avg": 57012,
+    "common": 62000,
+    "common_count": 3,
+    "cheapest_id": "gamerzlounge:https://gamerzlounge.me/playstation-5-disc-console-(new-slim-model-)-middle-east-version-ps5-console-in-egypt#GamerZlounge"
+   },
+   "all": {
+    "count": 37,
+    "stores": 13,
+    "min": 45000,
+    "max": 77999,
+    "median": 61999,
+    "avg": 60585,
+    "common": 55000,
+    "common_count": 3,
+    "cheapest_id": "gamerzlounge:https://gamerzlounge.me/playstation-5-disc-console-(new-slim-model-)-middle-east-version-ps5-console-in-egypt#GamerZlounge"
+   }
+  }
+ },
+ "prev_stats": {
+  "digital": {
+   "console": {
     "count": 14,
     "stores": 9,
     "min": 45999,
@@ -3575,57 +3485,7 @@
    }
   }
  },
- "prev_stats": {
-  "digital": {
-   "console": {
-    "count": 5,
-    "stores": 1,
-    "min": 49839,
-    "max": 66999,
-    "median": 54999,
-    "avg": 55567,
-    "common": 50000,
-    "common_count": 2,
-    "cheapest_id": "noon:N71638633V"
-   },
-   "all": {
-    "count": 7,
-    "stores": 1,
-    "min": 49839,
-    "max": 66999,
-    "median": 55999,
-    "avg": 58262,
-    "common": 50000,
-    "common_count": 2,
-    "cheapest_id": "noon:N71638633V"
-   }
-  },
-  "disc": {
-   "console": {
-    "count": 6,
-    "stores": 2,
-    "min": 53000,
-    "max": 63999,
-    "median": 54505,
-    "avg": 56652,
-    "common": 54000,
-    "common_count": 2,
-    "cheapest_id": "noon:N70022609V"
-   },
-   "all": {
-    "count": 12,
-    "stores": 2,
-    "min": 53000,
-    "max": 77999,
-    "median": 64499,
-    "avg": 63409,
-    "common": 54000,
-    "common_count": 2,
-    "cheapest_id": "noon:N70022609V"
-   }
-  }
- },
- "prev_date": "2026-12-07",
+ "prev_date": "2026-12-08",
  "directory": [
   {
    "id": "amazon",
